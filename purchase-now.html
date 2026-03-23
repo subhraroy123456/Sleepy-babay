@@ -1,0 +1,1296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sleepy Baby</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css">
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/responsive.css">
+</head>
+
+<body>
+
+    <div class="scrolltotop">
+        <img src="assets/to-top.png" alt="">
+    </div>
+
+    <!--HEADER SECTION-->
+    <header>
+        <div class="header-img">
+            <img src="assets/header-img.png" alt="">
+        </div>
+        <nav>
+            <div class="container container-flex">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="assets/logo-header.svg" alt="">
+                    </a>
+                </div>
+
+                <div class="nav-right">
+                    <div class="menu">
+                        <ul class="list-unstyled p-0 m-0">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="">Purchase now</a></li>
+                            <li><a href="">Insight</a></li>
+                            <li><a href="">Benefits</a></li>
+                            <li><a href="">FAQs</a></li>
+                            <li><a href="">Contact</a></li>
+                        </ul>
+                        <div class="times">
+                            <iconify-icon icon="material-symbols:close-rounded"></iconify-icon>
+                        </div>
+                    </div>
+                    <div class="bars">
+                        <iconify-icon icon="prime:bars"></iconify-icon>
+                    </div>
+                    <div class="cart">
+                        <a href=""><svg width="35" height="35" viewBox="0 0 35 35" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M17.5 19.4906C15.9822 19.4924 14.5107 18.9681 13.336 18.0068C12.1614 17.0456 11.3563 15.7069 11.0578 14.2188C11.034 14.062 11.0446 13.9019 11.0888 13.7497C11.133 13.5974 11.2098 13.4566 11.3138 13.3369C11.4178 13.2173 11.5467 13.1217 11.6913 13.0568C11.836 12.9918 11.993 12.9591 12.1515 12.9609C12.4121 12.9572 12.6655 13.0465 12.866 13.213C13.0665 13.3794 13.201 13.6119 13.2453 13.8688C13.4513 14.8519 13.9893 15.7343 14.7691 16.3676C15.5488 17.0009 16.5228 17.3466 17.5273 17.3466C18.5319 17.3466 19.5058 17.0009 20.2856 16.3676C21.0653 15.7343 21.6034 14.8519 21.8094 13.8688C21.8536 13.6119 21.9881 13.3794 22.1887 13.213C22.3892 13.0465 22.6425 12.9572 22.9031 12.9609C23.0617 12.9591 23.2187 12.9918 23.3633 13.0568C23.508 13.1217 23.6368 13.2173 23.7408 13.3369C23.8449 13.4566 23.9217 13.5974 23.9659 13.7497C24.0101 13.9019 24.0207 14.062 23.9969 14.2188C23.6966 15.7162 22.8834 17.062 21.6975 18.0243C20.5116 18.9866 19.0272 19.5052 17.5 19.4906Z"
+                                    fill="#342E4A" />
+                                <path
+                                    d="M27.2346 33.9063H7.76582C7.32076 33.9068 6.88024 33.8168 6.47106 33.6418C6.06187 33.4667 5.69258 33.2102 5.38564 32.8879C5.0787 32.5656 4.84054 32.1843 4.68563 31.7671C4.53073 31.3498 4.46232 30.9054 4.48457 30.4609L5.37051 11.6047C5.40718 10.7593 5.769 9.96081 6.38042 9.37588C6.99185 8.79095 7.8056 8.46483 8.65176 8.46563H26.3486C27.1948 8.46483 28.0085 8.79095 28.62 9.37588C29.2314 9.96081 29.5932 10.7593 29.6299 11.6047L30.5158 30.4609C30.5381 30.9054 30.4697 31.3498 30.3148 31.7671C30.1599 32.1843 29.9217 32.5656 29.6148 32.8879C29.3078 33.2102 28.9385 33.4667 28.5293 33.6418C28.1202 33.8168 27.6796 33.9068 27.2346 33.9063ZM8.65176 10.6641C8.36168 10.6641 8.08348 10.7793 7.87836 10.9844C7.67324 11.1895 7.55801 11.4677 7.55801 11.7578L6.67207 30.5703C6.66466 30.7185 6.68746 30.8666 6.73909 31.0057C6.79073 31.1448 6.87012 31.2719 6.97243 31.3793C7.07474 31.4867 7.19784 31.5722 7.33423 31.6306C7.47063 31.6889 7.61747 31.7189 7.76582 31.7188H27.2346C27.3829 31.7189 27.5298 31.6889 27.6662 31.6306C27.8026 31.5722 27.9257 31.4867 28.028 31.3793C28.1303 31.2719 28.2097 31.1448 28.2613 31.0057C28.3129 30.8666 28.3357 30.7185 28.3283 30.5703L27.4424 11.7141C27.4424 11.424 27.3272 11.1458 27.122 10.9407C26.9169 10.7355 26.6387 10.6203 26.3486 10.6203L8.65176 10.6641Z"
+                                    fill="#342E4A" />
+                                <path
+                                    d="M24.0625 9.57031H21.875V7.65625C21.875 6.49593 21.4141 5.38313 20.5936 4.56266C19.7731 3.74219 18.6603 3.28125 17.5 3.28125C16.3397 3.28125 15.2269 3.74219 14.4064 4.56266C13.5859 5.38313 13.125 6.49593 13.125 7.65625V9.57031H10.9375V7.65625C10.9375 5.91577 11.6289 4.24657 12.8596 3.01586C14.0903 1.78515 15.7595 1.09375 17.5 1.09375C19.2405 1.09375 20.9097 1.78515 22.1404 3.01586C23.3711 4.24657 24.0625 5.91577 24.0625 7.65625V9.57031Z"
+                                    fill="#342E4A" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!--HEADER SECTION-->
+
+    <!--BANNER SECTION-->
+    <section class="banner benefits-banner purchase-banner">
+        <div class="banner-right-star3">
+            <img src="assets/banner-hang-star-right3.png" alt="">
+        </div>
+        <div class="banner-right-cloud1">
+            <img src="assets/banner-cloud-left1.png" alt="">
+        </div>
+        <div class="banner-blink-star1">
+            <img src="assets/banner-right-star1.png" alt="">
+        </div>
+        <div class="banner-blink-left1">
+            <img src="assets/banner-blink-star1.png" alt="">
+        </div>
+        <div class="banner-inner">
+            <div class="banner-blink-left2">
+                <img src="assets/banner-blink-left-star2.png" alt="">
+            </div>
+            <div class="banner-blink-left3">
+                <img src="assets/banner-blink-left-star3.png" alt="">
+            </div>
+            <div class="banner-blink-star2">
+                <img src="assets/banner-right-star2.png" alt="">
+            </div>
+            <div class="banner-blink-star3">
+                <img src="assets/banner-right-star3.png" alt="">
+            </div>
+            <div class="banner-right-cloud2">
+                <img src="assets/banner-cloud-left2.png" alt="">
+            </div>
+            <div class="banner-right-cloud3">
+                <img src="assets/banner-cloud-right2.png" alt="">
+            </div>
+            <div class="banner-right-cloud4">
+                <img src="assets/banner-cloud-right1.png" alt="">
+            </div>
+            <div class="banner-left-star1">
+                <img src="assets/banner-hang-star-left1.png" alt="">
+            </div>
+            <div class="banner-left-star2">
+                <img src="assets/banner-hang-star-left2.png" alt="">
+            </div>
+            <div class="banner-left-star3">
+                <img src="assets/banner-hang-star-left3.png" alt="">
+            </div>
+            <div class="banner-right-star2">
+                <img src="assets/banner-hang-star-right2.png" alt="">
+            </div>
+            <div class="banner-right-star1">
+                <img src="assets/banner-hang-star-right1.png" alt="">
+            </div>
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <h1>Purchase Now</h1>
+                        <ul class="list-unstyled p-0 m-0">
+                            <li><a href="index.html">Home</a></li>
+                            <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                    <path fill="currentColor"
+                                        d="M10.376 9.176a.6.6 0 0 1 .849 0l2.4 2.4a.6.6 0 0 1 0 .848l-2.4 2.4a.6.6 0 0 1-.85-.848L12.353 12l-1.976-1.976a.6.6 0 0 1 0-.848" />
+                                </svg></li>
+                            <li>Purchase Now</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- <div class="banner-video">
+            <video src="assets/banner-video.mp4" muted loop autoplay playsinline></video>
+        </div> -->
+        <div class="banner-btm-img-dark">
+            <img src="assets/benefit-bg-cloud.png" alt="">
+        </div>
+        <div class="banner-btm-cloud">
+            <div class="marquee1">
+                <div class="cloud-img">
+                    <img src="assets/banner-white-cloud-btm.png" alt="">
+                </div>
+                <div class="cloud-img">
+                    <img src="assets/banner-white-cloud-btm.png" alt="">
+                </div>
+                <div class="cloud-img">
+                    <img src="assets/banner-white-cloud-btm.png" alt="">
+                </div>
+                <div class="cloud-img">
+                    <img src="assets/banner-white-cloud-btm.png" alt="">
+                </div>
+                <div class="cloud-img">
+                    <img src="assets/banner-white-cloud-btm.png" alt="">
+                </div>
+                <div class="cloud-img">
+                    <img src="assets/banner-white-cloud-btm.png" alt="">
+                </div>
+                <div class="cloud-img">
+                    <img src="assets/banner-white-cloud-btm.png" alt="">
+                </div>
+                <div class="cloud-img">
+                    <img src="assets/banner-white-cloud-btm.png" alt="">
+                </div>
+                <div class="cloud-img">
+                    <img src="assets/banner-white-cloud-btm.png" alt="">
+                </div>
+                <div class="cloud-img">
+                    <img src="assets/banner-white-cloud-btm.png" alt="">
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!--BANNER SECTION-->
+
+
+    <!--OUR BENEFIT-->
+    <section class="brand-logo-sec benefits-logo-sec">
+        <div class="container">
+            <div class="benefit-pg-cloud1">
+                <img src="assets/benefit-sec-cloud1.png" alt="">
+            </div>
+            <div class="benefit-pg-cloud2">
+                <img src="assets/benefit-sec-cloud2.png" alt="">
+            </div>
+            <div class="benefit-pg-cloud3">
+                <img src="assets/benefit-sec-cloud2.png" alt="">
+            </div>
+            <div class="benefit-pg-cloud4">
+                <img src="assets/benefit-sec-cloud-lg.png" alt="">
+            </div>
+            <div class="benefit-pg-cloud5">
+                <img src="assets/benefit-sec-cloud3.png" alt="">
+            </div>
+            <div class="benefit-pg-cloud6">
+                <img src="assets/benefit-sec-cloud4.png" alt="">
+            </div>
+            <div class="benefit-pg-cloud7">
+                <img src="assets/benefit-sec-cloud5.png" alt="">
+            </div>
+            <div class="benefit-pg-blink1">
+                <img src="assets/cart-blink.png" alt="">
+            </div>
+            <div class="benefit-pg-blink2">
+                <img src="assets/cart-blink.png" alt="">
+            </div>
+            <div class="benefit-pg-blink3">
+                <img src="assets/cart-blink.png" alt="">
+            </div>
+            <div class="benefit-pg-blink4">
+                <img src="assets/cart-blink.png" alt="">
+            </div>
+            <div class="benefit-pg-blink5">
+                <img src="assets/cart-blink.png" alt="">
+            </div>
+            <div class="benefit-pg-blink6">
+                <img src="assets/cart-blink.png" alt="">
+            </div>
+            <div class="benefit-pg-blink7">
+                <img src="assets/cart-blink.png" alt="">
+            </div>
+            <div class="row">
+                <div class="col-12">
+                    <div class="brand-logo-box-outer">
+                        <div class="port-cloud1">
+                            <img src="assets/cart-dark-cloud1.png" alt="">
+                            <div class="port-moon">
+                                <img src="assets/cart-cloud-moon.png" alt="">
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+    <!--OUR BENEFIT-->
+
+
+    <!--ADD TO CART SECTION-->
+    <section class="home-add-to-cart-sec purchase-now-sec2">
+        <!--CART-TOP-->
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="hm-cart-box">
+                        <div class="row g-0">
+                            <div class="col-12 col-md-6">
+                                <div class="hm-cart-box-left cart-box-inner">
+                                    <!-- <div class="port-cloud1">
+                                        <img src="assets/cart-dark-cloud1.png" alt="">
+                                        <div class="port-moon">
+                                            <img src="assets/cart-cloud-moon.png" alt="">
+                                        </div>
+                                    </div> -->
+                                    <div class="port-cloud2">
+                                        <img src="assets/cart-dark-cloud2.png" alt="">
+                                    </div>
+                                    <div class="port-cloud3">
+                                        <img src="assets/cart-dark-cloud3.png" alt="">
+                                    </div>
+                                    <div class="portfolio-gall-outer">
+                                        <div class="portfolio-gallery">
+
+                                            <div class="main-image">
+                                                <a href="assets/cart-main-img.png" data-fancybox="portfolio"
+                                                    id="mainLink" class="main-image">
+                                                    <img id="mainImg" src="assets/cart-main-img.png" alt="">
+                                                </a>
+                                            </div>
+
+                                            <div class="thumbnails">
+                                                <img class="thumb active" src="assets/cart-box-thumb1.png"
+                                                    data-full="assets/cart-main-img.png">
+                                                <img class="thumb" src="assets/cart-box-thumb2.png"
+                                                    data-full="assets/cart-box-thumb2.png">
+                                                <img class="thumb" src="assets/cart-box-thumb3.png"
+                                                    data-full="assets/cart-box-thumb3.png">
+                                                <!-- <img class="thumb" src="https://picsum.photos/id/1035/150/100"
+                                                data-full="https://picsum.photos/id/1035/800/500"> -->
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6">
+                                <div class="hm-cart-box-right cart-box-inner">
+                                    <h2>Sleepy Baby</h2>
+                                    <div class="box-right-flex">
+                                        <ul class="list-unstyled p-0 m-0">
+                                            <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                                    <path fill="currentColor"
+                                                        d="m12 17.275l-4.15 2.5q-.275.175-.575.15t-.525-.2t-.35-.437t-.05-.588l1.1-4.725L3.775 10.8q-.25-.225-.312-.513t.037-.562t.3-.45t.55-.225l4.85-.425l1.875-4.45q.125-.3.388-.45t.537-.15t.537.15t.388.45l1.875 4.45l4.85.425q.35.05.55.225t.3.45t.038.563t-.313.512l-3.675 3.175l1.1 4.725q.075.325-.05.588t-.35.437t-.525.2t-.575-.15z" />
+                                                </svg></li>
+                                            <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                                    <path fill="currentColor"
+                                                        d="m12 17.275l-4.15 2.5q-.275.175-.575.15t-.525-.2t-.35-.437t-.05-.588l1.1-4.725L3.775 10.8q-.25-.225-.312-.513t.037-.562t.3-.45t.55-.225l4.85-.425l1.875-4.45q.125-.3.388-.45t.537-.15t.537.15t.388.45l1.875 4.45l4.85.425q.35.05.55.225t.3.45t.038.563t-.313.512l-3.675 3.175l1.1 4.725q.075.325-.05.588t-.35.437t-.525.2t-.575-.15z" />
+                                                </svg></li>
+                                            <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                                    <path fill="currentColor"
+                                                        d="m12 17.275l-4.15 2.5q-.275.175-.575.15t-.525-.2t-.35-.437t-.05-.588l1.1-4.725L3.775 10.8q-.25-.225-.312-.513t.037-.562t.3-.45t.55-.225l4.85-.425l1.875-4.45q.125-.3.388-.45t.537-.15t.537.15t.388.45l1.875 4.45l4.85.425q.35.05.55.225t.3.45t.038.563t-.313.512l-3.675 3.175l1.1 4.725q.075.325-.05.588t-.35.437t-.525.2t-.575-.15z" />
+                                                </svg></li>
+                                            <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                                    <path fill="currentColor"
+                                                        d="m12 17.275l-4.15 2.5q-.275.175-.575.15t-.525-.2t-.35-.437t-.05-.588l1.1-4.725L3.775 10.8q-.25-.225-.312-.513t.037-.562t.3-.45t.55-.225l4.85-.425l1.875-4.45q.125-.3.388-.45t.537-.15t.537.15t.388.45l1.875 4.45l4.85.425q.35.05.55.225t.3.45t.038.563t-.313.512l-3.675 3.175l1.1 4.725q.075.325-.05.588t-.35.437t-.525.2t-.575-.15z" />
+                                                </svg></li>
+                                            <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                                    <path fill="currentColor"
+                                                        d="m12 17.275l-4.15 2.5q-.275.175-.575.15t-.525-.2t-.35-.437t-.05-.588l1.1-4.725L3.775 10.8q-.25-.225-.312-.513t.037-.562t.3-.45t.55-.225l4.85-.425l1.875-4.45q.125-.3.388-.45t.537-.15t.537.15t.388.45l1.875 4.45l4.85.425q.35.05.55.225t.3.45t.038.563t-.313.512l-3.675 3.175l1.1 4.725q.075.325-.05.588t-.35.437t-.525.2t-.575-.15z" />
+                                                </svg></li>
+                                        </ul>
+                                        <h6>40 Reviews</h6>
+
+                                    </div>
+                                    <h3>$63.99</h3>
+                                    <h4>Free Shipping</h4>
+                                    <p>From $16.00/mo at 0% APR with <span><svg width="77" height="19"
+                                                viewBox="0 0 77 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path
+                                                    d="M55.0984 5.63525H56.8484C58.0625 5.63525 58.6591 6.12317 58.6591 6.93865C58.6591 7.75489 58.0843 8.24205 56.9021 8.24205H55.0977L55.0984 5.63525ZM62.6297 11.8878C61.946 11.8878 61.6753 11.5275 61.6753 11.1673C61.6753 10.6794 62.2392 10.4567 63.3452 10.3298L64.2124 10.2348C64.158 11.1673 63.5187 11.8878 62.6297 11.8878Z"
+                                                    fill="#2E2E2E" />
+                                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                                    d="M51.0577 0C50.3068 0 49.5867 0.291459 49.0558 0.81026C48.5248 1.32906 48.2266 2.03271 48.2266 2.7664V15.352C48.2266 16.0857 48.5248 16.7893 49.0558 17.3081C49.5867 17.8269 50.3068 18.1184 51.0577 18.1184H74.1328C74.8836 18.1184 75.6037 17.8269 76.1347 17.3081C76.6656 16.7893 76.9639 16.0857 76.9639 15.352V2.7664C76.9639 2.03284 76.6657 1.32931 76.135 0.810528C75.6042 0.29175 74.8843 0.000201528 74.1336 0H51.0577ZM55.0998 12.6722V9.48252H57.1531C59.0291 9.48252 60.027 8.45424 60.027 6.897C60.027 5.339 59.0291 4.40648 57.1531 4.40648H53.7768V12.6722H55.0998ZM62.3596 12.8417C63.3683 12.8417 64.0294 12.407 64.3336 11.6652C64.4207 12.4921 64.9301 12.9154 66.0361 12.6297L66.047 11.7504C65.6021 11.7922 65.5158 11.6333 65.5158 11.1781V9.01588C65.5158 7.7444 64.6587 6.992 63.0751 6.992C61.5133 6.992 60.6135 7.75504 60.6135 9.0478H61.8283C61.8283 8.43296 62.2732 8.06208 63.0541 8.06208C63.8786 8.06208 64.2573 8.41168 64.2472 9.01588V9.29176L62.8472 9.43996C61.2753 9.60944 60.4073 10.1924 60.4073 11.21C60.4073 12.0468 61.0148 12.8417 62.3596 12.8417ZM70.0642 13.0849C69.5112 14.3997 68.6215 14.7911 67.2331 14.7911H66.6373V13.7104H67.2767C68.0366 13.7104 68.4044 13.4771 68.8058 12.8098L66.3449 7.16148H67.7115L69.4685 11.2837L71.0302 7.16148H72.3641L70.065 13.0857L70.0642 13.0849Z"
+                                                    fill="#2E2E2E" />
+                                                <path
+                                                    d="M5.43822 8.02181C3.60344 7.63497 2.786 7.48373 2.786 6.79669C2.786 6.15069 3.339 5.82845 4.44578 5.82845C5.418 5.82845 6.12967 6.24189 6.65389 7.05205C6.69278 7.11361 6.77444 7.13565 6.84133 7.10221L8.90633 6.08761C8.92381 6.07886 8.93929 6.06672 8.95181 6.05193C8.96434 6.03714 8.97365 6.02002 8.97918 6.0016C8.98471 5.98318 8.98635 5.96386 8.98398 5.9448C8.98162 5.92575 8.97532 5.90736 8.96544 5.89077C8.10833 4.44677 6.52556 3.65637 4.44033 3.65637C1.70178 3.65637 0 4.96813 0 7.05357C0 9.26897 2.072 9.82833 3.90989 10.2152C5.747 10.6028 6.56756 10.754 6.56756 11.441C6.56756 12.1281 5.96944 12.4518 4.77633 12.4518C3.675 12.4518 2.85756 11.9624 2.36367 11.0109C2.35509 10.9942 2.34323 10.9794 2.32875 10.9672C2.31428 10.955 2.29748 10.9458 2.27934 10.94C2.26119 10.9342 2.24205 10.932 2.22301 10.9335C2.20398 10.9349 2.18544 10.9401 2.16844 10.9486L0.108889 11.9396C0.0917094 11.9481 0.0764078 11.9598 0.0638609 11.974C0.051314 11.9883 0.0417685 12.0048 0.0357715 12.0227C0.0297744 12.0405 0.0274437 12.0594 0.0289129 12.0781C0.0303821 12.0969 0.0356224 12.1151 0.0443333 12.1319C0.861778 13.7294 2.53867 14.6285 4.77867 14.6285C7.63156 14.6285 9.35589 13.338 9.35589 11.188C9.35589 9.03717 7.27378 8.41321 5.43822 8.02637V8.02105V8.02181ZM16.5029 3.65637C15.3323 3.65637 14.2979 4.05993 13.5543 4.77889C13.5077 4.82221 13.4307 4.79029 13.4307 4.72797V0.142128C13.4309 0.123408 13.4273 0.104836 13.42 0.0875015C13.4128 0.0701668 13.4021 0.0544186 13.3885 0.0411808C13.375 0.027943 13.3589 0.0174822 13.3411 0.010412C13.3234 0.00334189 13.3044 -0.000195189 13.2852 8.30719e-06H10.7014C10.6823 -0.000195189 10.6633 0.00334189 10.6455 0.010412C10.6278 0.0174822 10.6117 0.027943 10.5981 0.0411808C10.5846 0.0544186 10.5739 0.0701668 10.5666 0.0875015C10.5594 0.104836 10.5558 0.123408 10.556 0.142128V14.3769C10.556 14.456 10.6206 14.5183 10.7014 14.5183H13.2852C13.3043 14.5185 13.3233 14.515 13.3409 14.508C13.3586 14.5009 13.3747 14.4905 13.3883 14.4774C13.4018 14.4642 13.4125 14.4486 13.4198 14.4313C13.4271 14.4141 13.4308 14.3956 13.4307 14.3769V8.13201C13.4307 6.92589 14.3819 6.00097 15.6629 6.00097C16.9454 6.00097 17.8741 6.90613 17.8741 8.13201V14.3762C17.8741 14.4552 17.9379 14.5175 18.0196 14.5175H20.6033C20.6224 14.5177 20.6414 14.5142 20.6591 14.5072C20.6767 14.5002 20.6928 14.4898 20.7064 14.4766C20.7199 14.4635 20.7306 14.4478 20.7379 14.4306C20.7452 14.4133 20.7489 14.3948 20.7488 14.3762V8.13201C20.7488 5.50849 18.9801 3.65637 16.5029 3.65637ZM25.9894 3.24825C24.5871 3.24825 23.2727 3.66625 22.3292 4.26893C22.2979 4.28864 22.2756 4.31939 22.2669 4.35478C22.2582 4.39017 22.2638 4.42748 22.2826 4.45893L23.4212 6.34981C23.4632 6.41745 23.5519 6.44101 23.6211 6.39997C24.3378 5.97976 25.1591 5.76047 25.9949 5.76613C28.2497 5.76613 29.9071 7.31349 29.9071 9.35789C29.9071 11.0998 28.5802 12.3903 26.8987 12.3903C25.5282 12.3903 24.577 11.6136 24.577 10.5184C24.577 9.89141 24.8508 9.37689 25.5648 9.01361C25.5822 9.0049 25.5976 8.99277 25.61 8.97798C25.6224 8.96319 25.6316 8.94606 25.6369 8.92766C25.6422 8.90926 25.6436 8.88998 25.641 8.87103C25.6383 8.85208 25.6317 8.83387 25.6216 8.81753L24.5474 7.04901C24.53 7.02049 24.5028 6.99887 24.4707 6.9879C24.4386 6.97693 24.4035 6.97731 24.3717 6.98897C22.9328 7.50805 21.9217 8.75749 21.9217 10.434C21.9217 12.9709 23.9983 14.8648 26.8963 14.8648C30.2797 14.8648 32.7126 12.5848 32.7126 9.31457C32.7126 5.80945 29.8814 3.24825 25.9894 3.24825ZM40.2702 3.63509C38.9636 3.63509 37.7953 4.10629 36.9437 4.93241C36.9336 4.94264 36.9206 4.94966 36.9064 4.95258C36.8922 4.95549 36.8774 4.95415 36.864 4.94874C36.8505 4.94333 36.8391 4.93409 36.8311 4.92223C36.8231 4.91037 36.819 4.89644 36.8192 4.88225V3.88665C36.8193 3.86799 36.8156 3.8495 36.8083 3.83226C36.8011 3.81501 36.7903 3.79935 36.7768 3.78619C36.7633 3.77304 36.7472 3.76265 36.7295 3.75562C36.7118 3.7486 36.6929 3.74509 36.6738 3.74529H34.1577C34.1384 3.74498 34.1194 3.74844 34.1015 3.75547C34.0837 3.76249 34.0675 3.77294 34.0538 3.78619C34.0402 3.79943 34.0294 3.81522 34.0222 3.8326C34.0149 3.84999 34.0112 3.86862 34.0114 3.88741V18.1009C34.0114 18.18 34.076 18.2423 34.1577 18.2423H36.7399C36.759 18.2426 36.7781 18.2392 36.7958 18.2322C36.8136 18.2252 36.8298 18.2148 36.8434 18.2017C36.857 18.1885 36.8678 18.1728 36.8752 18.1555C36.8825 18.1382 36.8862 18.1196 36.8861 18.1009V13.4398C36.8861 13.3775 36.9631 13.3464 37.0106 13.3866C37.8591 14.1558 38.983 14.6049 40.2694 14.6049C43.3004 14.6049 45.6641 12.2193 45.6641 9.12001C45.6641 6.02073 43.2981 3.63509 40.2702 3.63509ZM39.7802 12.1972C38.0574 12.1972 36.7508 10.8642 36.7508 9.10101C36.7508 7.33781 38.0551 6.00401 39.781 6.00401C41.5077 6.00401 42.8089 7.31577 42.8089 9.10101C42.8089 10.8855 41.5248 12.1972 39.7787 12.1972H39.7802Z"
+                                                    fill="#2E2E2E" />
+                                            </svg>
+                                        </span>
+                                        <a href="">View sample plans</a>
+                                    </p>
+                                    <div class="cart-box-list">
+                                        <ul class="list-unstyled p-0 m-0">
+                                            <li>Adjustable Speeds</li>
+                                            <li>White Noise Audio Included</li>
+                                            <li>Includes Secure and Adjustable Belt (Fits all baby sizes)</li>
+                                            <li>Red Blink feature for when charging needed</li>
+                                            <li>Green light feature when fully charged</li>
+                                            <li>Fast Charging Fully recharges in just 1.5 hours.</li>
+                                            <li>Extended Battery Life</li>
+                                            <li>Up to 7 hours of continuous use</li>
+                                            <li>Up to 10 hours of white noise playback</li>
+                                            <li>Most Households Own Two Devices (One For Home, One Charged In The Diaper
+                                                Bag
+                                                Ready On The Go)</li>
+                                            <li>Sleepy Baby Guarantee’s Better Sleep For Your Little One or Your Money
+                                                Back
+                                            </li>
+                                            <li>Certified and passed all Safety Tests</li>
+                                        </ul>
+                                    </div>
+
+                                    <p>Bundle Deal</p>
+                                    <div class="bundle-deal-items">
+                                        <div class="bundle-item active">
+                                            <p>1 Sleepy Baby</p>
+                                        </div>
+                                        <div class="bundle-item">
+                                            <p>2 Sleepy Babies</p>
+                                        </div>
+                                        <div class="bundle-item">
+                                            <p>3 Sleepy Babies</p>
+                                        </div>
+                                    </div>
+
+                                    <p>Perfect for first-time use or gifting</p>
+
+                                    <div class="cart-box-inc-dec">
+                                        <p>Quantity</p>
+                                        <div class="counter">
+                                            <button class="btnn minus">−</button>
+                                            <span class="value">1</span>
+                                            <button class="btnn plus">+</button>
+                                        </div>
+                                    </div>
+
+                                    <div class="line"></div>
+
+                                    <div class="cart-box-btns">
+                                        <a href="#" class="btnn">Add to Cart</a>
+                                        <a href="#" class="btnn btnn-dark">Buy With <span><svg width="46" height="19"
+                                                    viewBox="0 0 46 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M5.43822 8.02181C3.60344 7.63497 2.786 7.48373 2.786 6.79669C2.786 6.15069 3.339 5.82845 4.44578 5.82845C5.418 5.82845 6.12967 6.24189 6.65389 7.05205C6.69278 7.11361 6.77444 7.13565 6.84133 7.10221L8.90633 6.08761C8.92381 6.07886 8.93929 6.06672 8.95181 6.05193C8.96434 6.03714 8.97365 6.02002 8.97918 6.0016C8.98471 5.98318 8.98635 5.96386 8.98398 5.9448C8.98162 5.92575 8.97532 5.90736 8.96544 5.89077C8.10833 4.44677 6.52556 3.65637 4.44033 3.65637C1.70178 3.65637 0 4.96813 0 7.05357C0 9.26897 2.072 9.82833 3.90989 10.2152C5.747 10.6028 6.56756 10.754 6.56756 11.441C6.56756 12.1281 5.96944 12.4518 4.77633 12.4518C3.675 12.4518 2.85756 11.9624 2.36367 11.0109C2.35509 10.9942 2.34323 10.9794 2.32875 10.9672C2.31428 10.955 2.29748 10.9458 2.27934 10.94C2.26119 10.9342 2.24205 10.932 2.22301 10.9335C2.20398 10.9349 2.18544 10.9401 2.16844 10.9486L0.108889 11.9396C0.0917094 11.9481 0.0764078 11.9598 0.0638609 11.974C0.051314 11.9883 0.0417685 12.0048 0.0357715 12.0227C0.0297744 12.0405 0.0274437 12.0594 0.0289129 12.0781C0.0303821 12.0969 0.0356224 12.1151 0.0443333 12.1319C0.861778 13.7294 2.53867 14.6285 4.77867 14.6285C7.63156 14.6285 9.35589 13.338 9.35589 11.188C9.35589 9.03717 7.27378 8.41321 5.43822 8.02637V8.02105V8.02181ZM16.5029 3.65637C15.3323 3.65637 14.2979 4.05993 13.5543 4.77889C13.5077 4.82221 13.4307 4.79029 13.4307 4.72797V0.142128C13.4309 0.123408 13.4273 0.104836 13.42 0.0875015C13.4128 0.0701668 13.4021 0.0544186 13.3885 0.0411808C13.375 0.027943 13.3589 0.0174822 13.3411 0.010412C13.3234 0.00334189 13.3044 -0.000195189 13.2852 8.30719e-06H10.7014C10.6823 -0.000195189 10.6633 0.00334189 10.6455 0.010412C10.6278 0.0174822 10.6117 0.027943 10.5981 0.0411808C10.5846 0.0544186 10.5739 0.0701668 10.5666 0.0875015C10.5594 0.104836 10.5558 0.123408 10.556 0.142128V14.3769C10.556 14.456 10.6206 14.5183 10.7014 14.5183H13.2852C13.3043 14.5185 13.3233 14.515 13.3409 14.508C13.3586 14.5009 13.3747 14.4905 13.3883 14.4774C13.4018 14.4642 13.4125 14.4486 13.4198 14.4313C13.4271 14.4141 13.4308 14.3956 13.4307 14.3769V8.13201C13.4307 6.92589 14.3819 6.00097 15.6629 6.00097C16.9454 6.00097 17.8741 6.90613 17.8741 8.13201V14.3762C17.8741 14.4552 17.9379 14.5175 18.0196 14.5175H20.6033C20.6224 14.5177 20.6414 14.5142 20.6591 14.5072C20.6767 14.5002 20.6928 14.4898 20.7064 14.4766C20.7199 14.4635 20.7306 14.4478 20.7379 14.4306C20.7452 14.4133 20.7489 14.3948 20.7488 14.3762V8.13201C20.7488 5.50849 18.9801 3.65637 16.5029 3.65637ZM25.9894 3.24825C24.5871 3.24825 23.2727 3.66625 22.3292 4.26893C22.2979 4.28864 22.2756 4.31939 22.2669 4.35478C22.2582 4.39017 22.2638 4.42748 22.2826 4.45893L23.4212 6.34981C23.4632 6.41745 23.5519 6.44101 23.6211 6.39997C24.3378 5.97976 25.1591 5.76047 25.9949 5.76613C28.2497 5.76613 29.9071 7.31349 29.9071 9.35789C29.9071 11.0998 28.5802 12.3903 26.8987 12.3903C25.5282 12.3903 24.577 11.6136 24.577 10.5184C24.577 9.89141 24.8508 9.37689 25.5648 9.01361C25.5822 9.0049 25.5976 8.99277 25.61 8.97798C25.6224 8.96319 25.6316 8.94606 25.6369 8.92766C25.6422 8.90926 25.6436 8.88998 25.641 8.87103C25.6383 8.85208 25.6317 8.83387 25.6216 8.81753L24.5474 7.04901C24.53 7.02049 24.5028 6.99887 24.4707 6.9879C24.4386 6.97693 24.4035 6.97731 24.3717 6.98897C22.9328 7.50805 21.9217 8.75749 21.9217 10.434C21.9217 12.9709 23.9983 14.8648 26.8963 14.8648C30.2797 14.8648 32.7126 12.5848 32.7126 9.31457C32.7126 5.80945 29.8814 3.24825 25.9894 3.24825ZM40.2702 3.63509C38.9636 3.63509 37.7953 4.10629 36.9437 4.93241C36.9336 4.94264 36.9206 4.94966 36.9064 4.95258C36.8922 4.95549 36.8774 4.95415 36.864 4.94874C36.8505 4.94333 36.8391 4.93409 36.8311 4.92223C36.8231 4.91037 36.819 4.89644 36.8192 4.88225V3.88665C36.8193 3.86799 36.8156 3.8495 36.8083 3.83226C36.8011 3.81501 36.7903 3.79935 36.7768 3.78619C36.7633 3.77304 36.7472 3.76265 36.7295 3.75562C36.7118 3.7486 36.6929 3.74509 36.6738 3.74529H34.1577C34.1384 3.74498 34.1194 3.74844 34.1015 3.75547C34.0837 3.76249 34.0675 3.77294 34.0538 3.78619C34.0402 3.79943 34.0294 3.81522 34.0222 3.8326C34.0149 3.84999 34.0112 3.86862 34.0114 3.88741V18.1009C34.0114 18.18 34.076 18.2423 34.1577 18.2423H36.7399C36.759 18.2426 36.7781 18.2392 36.7958 18.2322C36.8136 18.2252 36.8298 18.2148 36.8434 18.2017C36.857 18.1885 36.8678 18.1728 36.8752 18.1555C36.8825 18.1382 36.8862 18.1196 36.8861 18.1009V13.4398C36.8861 13.3775 36.9631 13.3464 37.0106 13.3866C37.8591 14.1558 38.983 14.6049 40.2694 14.6049C43.3004 14.6049 45.6641 12.2193 45.6641 9.12001C45.6641 6.02073 43.2981 3.63509 40.2702 3.63509ZM39.7802 12.1972C38.0574 12.1972 36.7508 10.8642 36.7508 9.10101C36.7508 7.33781 38.0551 6.00401 39.781 6.00401C41.5077 6.00401 42.8089 7.31577 42.8089 9.10101C42.8089 10.8855 41.5248 12.1972 39.7787 12.1972H39.7802Z"
+                                                        fill="white" />
+                                                </svg>
+                                            </span></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--CART TOP-->
+
+        <!--CART BOTTOM-->
+        <div class="hm-cart-box-btm-section">
+            <div class="container">
+                <div class="hm-cart-btm-box-outer">
+                    <div class="cart-tab-cloud1">
+                        <img src="assets/cart-tab-cloud1.png" alt="">
+                    </div>
+                    <div class="cart-tab-cloud2">
+                        <img src="assets/cart-tab-cloud2.png" alt="">
+                    </div>
+                    <div class="cart-tab-cloud3">
+                        <img src="assets/cart-tab-cloud3.png" alt="">
+                    </div>
+                    <div class="cart-tab-cloud4">
+                        <img src="assets/cart-tab-cloud4.png" alt="">
+                    </div>
+                    <div class="cart-blink-star1">
+                        <img src="assets/cart-blink.png" alt="">
+                    </div>
+                    <div class="cart-blink-star2">
+                        <img src="assets/cart-blink.png" alt="">
+                    </div>
+                    <div class="cart-blink-star3">
+                        <img src="assets/cart-blink.png" alt="">
+                    </div>
+                    <div class="cart-blink-star4">
+                        <img src="assets/cart-blink.png" alt="">
+                    </div>
+                    <div class="cart-med-star1">
+                        <img src="assets/cart-med-star.png" alt="">
+                    </div>
+                    <div class="cart-med-star2">
+                        <img src="assets/cart-med-star2.png" alt="">
+                    </div>
+                    <div class="cart-med-star3">
+                        <img src="assets/cart-med-star3.png" alt="">
+                    </div>
+                    <div class="cart-med-star4">
+                        <img src="assets/cart-med-star4.png" alt="">
+                    </div>
+                    <div class="cart-med-star5">
+                        <img src="assets/cart-med-star5.png" alt="">
+                    </div>
+                    <div class="cart-med-star6">
+                        <img src="assets/cart-med-star6.png" alt="">
+                    </div>
+                    <div class="hm-cart-btm-box">
+
+                        <div class="tabs-cart-btm">
+                            <div class="cart-box-tab-buttons">
+                                <button class="cart-bx-tab-btn active" data-tab="tab1">Product Detail</button>
+                                <button class="cart-bx-tab-btn" data-tab="tab2">Product Specs</button>
+                                <button class="cart-bx-tab-btn" data-tab="tab3">Return & Refund Policy</button>
+                                <button class="cart-bx-tab-btn" data-tab="tab4">Dimensions Policy</button>
+                            </div>
+
+                            <div class="cart-box-tab-content">
+                                <div class="cart-bx-tab-panel active" id="tab1">
+                                    <h4>Months: 0+</h4>
+                                    <p>
+                                        <b>Say goodbye to sleepless nights and fussy bedtimes</b>. Sleepy Baby is your
+                                        hands-free sleep aid for ages 0+ that gently pats and lulls your baby to sleep
+                                        and helps them stay asleep. The soft, heart-shaped plush paddle delivers a
+                                        calming, automatic tapping motion that mimics the natural rhythm of your hand,
+                                        soothing your baby without the need for constant holding or rocking.
+                                        With adjustable patting speeds, you can customize the motion to match what works
+                                        best for your baby. Built-in white noise adds a layer of calming sound to create
+                                        the perfect sleep environment. It’s two essential sleep tools in one simple,
+                                        easy-to-use device that helps babies relax and sleep longer.
+                                        Trusted by real parents and tested on many babies, Sleepy Baby is made from
+                                        baby-safe materials and designed for daily use. If it doesn’t help your baby
+                                        sleep better, we offer a full money-back guarantee. No worries. We’ve gone
+                                        through it ourselves and just want to help with giving rest for your baby and
+                                        peace of mind for you.
+                                    </p>
+                                </div>
+                                <div class="cart-bx-tab-panel" id="tab2">
+                                    <ul class="list-unstyled p-0 m-0">
+                                        <li>Automatic & Adjustable Speeds</li>
+                                        <li>White Noise Audio</li>
+                                        <li>Red Blink feature for when charging needed</li>
+                                        <li>Green light feature when fully charged</li>
+                                        <li>Includes Belt to keep nice and stable.</li>
+                                        <li>Quickly Charged 1.5 hours</li>
+                                        <li>Long lasting charge up to 5 hours, White noise Up to 10 Hours</li>
+                                        <li>Safety Tested and CPC certificate Obtained</li>
+                                    </ul>
+                                </div>
+                                <div class="cart-bx-tab-panel" id="tab3">
+                                    <h4>Return & Refund:</h4>
+                                    <p>We want you to feel completely confident in your purchase. That’s why every
+                                        Sleepy Baby comes with a 30-day money-back guarantee. If it doesn’t help your
+                                        baby sleep better, you can return it for a full refund, no questions asked.
+
+                                    </p>
+
+                                    <h4>Warranty</h4>
+                                    <p>We stand by the quality of our product. Sleepy Baby includes an 12-month
+                                        warranty, and if it breaks or stops working within 12 months, we’ll replace it
+                                        or make it right. Our product has been thoroughly tested, and your satisfaction
+                                        is our top priority.
+
+                                    </p>
+
+                                    <a href="" class="view-policy">View full return policy</a>
+                                </div>
+                                <div class="cart-bx-tab-panel" id="tab4">
+                                    <ul class="list-unstyled p-0 m-0">
+                                        <li>5 Inch x 6 Inch Height x 3 Inch Width</li>
+                                        <li>0.3 pounds (136 grams)</li>
+                                        <li>Cotton and Polyester</li>
+
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <!--CART BOTTOM-->
+    </section>
+    <!--ADD TO CART SECTION-->
+
+
+    <!--BEST OPTION SECTION-->
+    <section class="option-sec">
+        <div class="best-option-img">
+            <img src="assets/best-option-bg.png" alt="">
+        </div>
+        <div class="best-option-img2">
+            <img src="assets/table-cloud-btm.png" alt="">
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="top-heading">
+                        <h2>Your <em>Best Option</em>, Clearly Compared</h2>
+                    </div>
+
+                    <div class="option-table-box">
+                        <div class="table-responsive">
+                            <table class="table">
+                                <thead>
+                                    <tr>
+                                        <th>Features</th>
+                                        <th>
+                                            <img src="assets/table-header-img1.png" alt="">
+                                        </th>
+                                        <th>
+                                            <img src="assets/table-header-img2.png" alt="">
+                                            <h4>Generic Patting Device</h4>
+                                        </th>
+                                        <th>
+                                            <img src="assets/table-header-img3.png" alt="">
+                                            <h4>Sound Machine</h4>
+                                        </th>
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                            <div class="table-flex">
+                                                <img src="assets/table-body-icon1.png" alt="">
+                                                <h5>Mimics Parent Patting</h5>
+                                            </div>
+                                        </td>
+
+                                        <td>
+                                            <img src="assets/table-check-icon.png" alt="">
+                                            <p>rhythmic, gentle motion</p>
+                                        </td>
+                                        <td>
+
+                                            <p>uncomfortable thumping</p>
+                                        </td>
+                                        <td>
+                                            <img src="assets/table-close-icon.png" alt="">
+                                            <p>no patting capability</p>
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>
+                                            <div class="table-flex">
+                                                <img src="assets/table-body-icon2.png" alt="">
+                                                <h5>White Noise</h5>
+                                            </div>
+                                        </td>
+
+                                        <td>
+                                            <img src="assets/table-check-icon.png" alt="">
+                                            <p>soothing sound option</p>
+                                        </td>
+                                        <td>
+                                            <img src="assets/table-close-icon.png" alt="">
+                                            <p>no white noise</p>
+                                        </td>
+                                        <td>
+
+                                            <p>limited noise hearing-range</p>
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>
+                                            <div class="table-flex">
+                                                <img src="assets/table-body-icon3.png" alt="">
+                                                <h5>Smart Settings</h5>
+                                            </div>
+                                        </td>
+
+                                        <td>
+                                            <img src="assets/table-check-icon.png" alt="">
+                                            <p>multi-function customizing</p>
+                                        </td>
+                                        <td>
+                                            <img src="assets/table-close-icon.png" alt="">
+                                            <p>no feature specializing</p>
+                                        </td>
+                                        <td>
+
+                                            <p>clunky buttons & volume wheels</p>
+                                        </td>
+                                    </tr>
+
+
+                                    <tr>
+                                        <td>
+                                            <div class="table-flex">
+                                                <img src="assets/table-body-icon4.png" alt="">
+                                                <h5>Battery Life</h5>
+                                            </div>
+                                        </td>
+
+                                        <td>
+                                            <img src="assets/table-check-icon.png" alt="">
+                                            <p>long-lasting, fast charging</p>
+                                        </td>
+                                        <td>
+                                            <img src="assets/table-close-icon.png" alt="">
+                                            <p>expensive battery draining</p>
+                                        </td>
+                                        <td>
+                                            <img src="assets/table-close-icon.png" alt="">
+                                            <p>plug-in stuck to wall</p>
+                                        </td>
+                                    </tr>
+
+
+                                    <tr>
+                                        <td>
+                                            <div class="table-flex">
+                                                <img src="assets/table-body-icon5.png" alt="">
+                                                <h5>Take It Anywhere</h5>
+                                            </div>
+                                        </td>
+
+                                        <td>
+                                            <img src="assets/table-check-icon.png" alt="">
+                                            <p>compact & lightweight</p>
+                                        </td>
+                                        <td>
+                                            <img src="assets/table-close-icon.png" alt="">
+                                            <p>bulky & heavy</p>
+                                        </td>
+                                        <td>
+                                            <img src="assets/table-close-icon.png" alt="">
+                                            <p>not portable</p>
+                                        </td>
+                                    </tr>
+
+
+                                    <tr>
+                                        <td>
+                                            <div class="table-flex">
+                                                <img src="assets/table-body-icon6.png" alt="">
+                                                <h5>Certified</h5>
+                                            </div>
+                                        </td>
+
+                                        <td>
+                                            <img src="assets/table-check-icon.png" alt="">
+                                            <p>CPC tested & certified</p>
+                                        </td>
+                                        <td>
+                                            <img src="assets/table-close-icon.png" alt="">
+                                            <p>qualifications unknown</p>
+                                        </td>
+                                        <td>
+                                            <img src="assets/table-close-icon.png" alt="">
+                                            <p>limited requirements</p>
+                                        </td>
+                                    </tr>
+
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--BEST OPTION SECTION-->
+
+
+    <!--DOCTORS LOVE-->
+    <section class="doctor-love-section purchase-doctor-love-sec">
+
+        <div class="container">
+            <div class="doc-love-star1">
+                <img src="assets/doc-love-star1.png" alt="">
+            </div>
+            <div class="doc-love-star4">
+                <img src="assets/doc-love-star1.png" alt="">
+            </div>
+            <div class="doc-love-star2">
+                <img src="assets/doc-love-star2.png" alt="">
+            </div>
+            <div class="doc-love-star3">
+                <img src="assets/doc-love-star2.png" alt="">
+            </div>
+            <div class="doc-love-cloud1">
+                <img src="assets/doc-love-cloud1.png" alt="">
+            </div>
+            <div class="doc-love-cloud2">
+                <img src="assets/doc-love-cloud2.png" alt="">
+            </div>
+            <div class="doc-love-cloud3">
+                <img src="assets/doc-love-cloud3.png" alt="">
+            </div>
+            <div class="doc-love-cloud4">
+                <img src="assets/doc-love-cloud4.png" alt="">
+            </div>
+            <div class="doc-love-blink-star1">
+                <img src="assets/cart-blink.png" alt="">
+            </div>
+            <div class="doc-love-blink-star4">
+                <img src="assets/cart-blink.png" alt="">
+            </div>
+            <div class="doc-love-blink-star5">
+                <img src="assets/cart-blink.png" alt="">
+            </div>
+            <div class="doc-love-blink-star6">
+                <img src="assets/cart-blink.png" alt="">
+            </div>
+            <div class="doc-love-blink-star7">
+                <img src="assets/cart-blink.png" alt="">
+            </div>
+            <div class="row">
+                <div class="col-12">
+                    <div class="doctor-love-wrapper">
+                        <div class="doc-love-blink-star3">
+                            <img src="assets/cart-blink.png" alt="">
+                        </div>
+                        <div class="top-heading">
+                            <div class="doc-love-blink-star2">
+                                <img src="assets/cart-blink.png" alt="">
+                            </div>
+                            <h2>Doctor’s <em>Love</em></h2>
+                        </div>
+                        <div class="doc-love-img">
+                            <div class="doc-love-moon">
+                                <img src="assets/doc-moon.png" alt="">
+                            </div>
+                            <img src="assets/doc-cloud-img.png" alt="">
+                            <div class="doc-love-img-content">
+                                <p>“Healthy sleep habits in the early months support a child’s growth and help protect
+                                    parents’ emotional well-being. Tools that make this stage more manageable can have a
+                                    meaningful impact on the whole family.”
+                                </p>
+                                <div class="content-btm">
+                                    <div class="left">
+                                        <img src="assets/client.png" alt="">
+                                    </div>
+                                    <div class="right">
+                                        <h5>Dr. Valerie Cummings, PhD</h5>
+                                        <h6>Owner Children’s Therapy Center</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--DOCTORS LOVE-->
+
+
+    <!--BENEFITS SECTION -->
+    <section class="benefits-section">
+        <div class="benefits-cloud1">
+            <img src="assets/benefits-cloud1.png" alt="">
+        </div>
+        <div class="benefits-cloud2">
+            <img src="assets/benefits-cloud2.png" alt="">
+        </div>
+        <div class="benefits-blink-star">
+            <img src="assets/cart-blink.png" alt="">
+        </div>
+        <div class="benefits-blink-star2">
+            <img src="assets/cart-blink.png" alt="">
+        </div>
+        <div class="benefits-star1">
+            <img src="assets/cart-med-star.png" alt="">
+        </div>
+        <div class="benefits-star2">
+            <img src="assets/cart-med-star.png" alt="">
+        </div>
+        <div class="benefits-star3">
+            <img src="assets/cart-med-star.png" alt="">
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="top-heading">
+                        <h2>Key <em>Benefits</em></h2>
+                    </div>
+                </div>
+            </div>
+
+            <div class="benfits-btm">
+                <div class="row align-items-center gy-5">
+                    <div class="col-12 col-lg-4 col-md-12">
+                        <div class="benefits-left">
+                            <div class="benefits-el">
+                                <div class="icon">
+                                    <svg width="53" height="53" viewBox="0 0 53 53" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M12.3315 39.9683C14.4139 46.6001 20.6608 51.4152 28.037 51.4152C35.4131 51.4152 41.6258 46.6243 43.7228 40.0167"
+                                            stroke="#F4E27C" stroke-width="2" stroke-miterlimit="10" />
+                                        <path
+                                            d="M20.5727 34.8921L20.2159 36.3406L19.7271 36.2243L20.0839 34.7759L20.5727 34.8921Z"
+                                            fill="#F4E27C" stroke="#F4E27C" stroke-width="0.77"
+                                            stroke-miterlimit="10" />
+                                        <path
+                                            d="M21.6675 34.8921L22.0243 36.3406L22.5131 36.2243L22.1563 34.7759L21.6675 34.8921Z"
+                                            fill="#F4E27C" stroke="#F4E27C" stroke-width="0.77"
+                                            stroke-miterlimit="10" />
+                                        <path
+                                            d="M19.3263 34.3058L18.1043 35.173L17.811 34.766L19.0331 33.8989L19.3263 34.3058Z"
+                                            fill="#F4E27C" stroke="#F4E27C" stroke-width="0.77"
+                                            stroke-miterlimit="10" />
+                                        <path
+                                            d="M22.8999 34.2912L24.1219 35.1583L24.4152 34.7514L23.1932 33.8843L22.8999 34.2912Z"
+                                            fill="#F4E27C" stroke="#F4E27C" stroke-width="0.77"
+                                            stroke-miterlimit="10" />
+                                        <path
+                                            d="M23.589 33.9229C23.3641 34.3298 23.0415 34.6592 22.6114 34.9063C22.1812 35.1533 21.6777 35.2793 21.0961 35.2793C20.5144 35.2793 20.0109 35.1533 19.5612 34.9063C19.1164 34.6592 18.7644 34.3007 18.5152 33.8357C18.5103 33.8211 18.5005 33.6952 18.4956 33.6807H19.0431C19.263 34.0343 19.5514 34.4073 19.8985 34.5817C20.2651 34.7658 20.6512 34.853 21.0814 34.853C21.5116 34.853 21.9026 34.7658 22.2643 34.5817C22.6163 34.4025 22.8998 34.0295 23.11 33.6807H23.6476C23.6281 33.7194 23.6085 33.8793 23.5841 33.918L23.589 33.9229Z"
+                                            fill="#FDFFFE" stroke="#F4E27C" stroke-width="0.77"
+                                            stroke-miterlimit="10" />
+                                        <path
+                                            d="M34.4789 34.8921L34.1221 36.3406L33.6333 36.2243L33.9901 34.7759L34.4789 34.8921Z"
+                                            fill="#F4E27C" stroke="#F4E27C" stroke-width="0.77"
+                                            stroke-miterlimit="10" />
+                                        <path
+                                            d="M35.5747 34.8921L35.9315 36.3406L36.4203 36.2243L36.0635 34.7759L35.5747 34.8921Z"
+                                            fill="#F4E27C" stroke="#F4E27C" stroke-width="0.77"
+                                            stroke-miterlimit="10" />
+                                        <path
+                                            d="M33.2326 34.3058L32.0106 35.173L31.7173 34.766L32.9393 33.8989L33.2326 34.3058Z"
+                                            fill="#F4E27C" stroke="#F4E27C" stroke-width="0.77"
+                                            stroke-miterlimit="10" />
+                                        <path
+                                            d="M36.8062 34.2912L38.0282 35.1583L38.3215 34.7514L37.0994 33.8843L36.8062 34.2912Z"
+                                            fill="#F4E27C" stroke="#F4E27C" stroke-width="0.77"
+                                            stroke-miterlimit="10" />
+                                        <path
+                                            d="M37.4952 33.9229C37.2704 34.3298 36.9478 34.6592 36.5176 34.9063C36.0875 35.1533 35.584 35.2793 35.0023 35.2793C34.4206 35.2793 33.9172 35.1533 33.4675 34.9063C33.0226 34.6592 32.6707 34.3007 32.4214 33.8357C32.4165 33.8211 32.4067 33.6952 32.4019 33.6807H32.9493C33.1693 34.0343 33.4577 34.4073 33.8047 34.5817C34.1713 34.7658 34.5575 34.853 34.9877 34.853C35.4178 34.853 35.8089 34.7658 36.1706 34.5817C36.5225 34.4025 36.806 34.0295 37.0162 33.6807H37.5539C37.5343 33.7194 37.5148 33.8793 37.4903 33.918L37.4952 33.9229Z"
+                                            fill="#FDFFFE" stroke="#F4E27C" stroke-width="0.77"
+                                            stroke-miterlimit="10" />
+                                        <path
+                                            d="M33.8636 42.0566C33.8636 44.3044 31.2534 46.1307 28.037 46.1307C24.8207 46.1307 22.2104 44.3044 22.2104 42.0566"
+                                            stroke="#F4E27C" stroke-width="2" stroke-miterlimit="10" />
+                                        <path
+                                            d="M14.7019 33.0753C14.4086 32.2518 13.9149 31.5445 13.3088 30.9874C12.5218 30.2511 11.5393 29.7618 10.4395 29.6359C10.2293 29.6068 10.0338 29.5923 9.81868 29.5923C6.91027 29.5923 4.54443 32.0725 4.54443 35.1244C4.54443 38.1763 6.90538 40.642 9.81868 40.642C10.0729 40.642 10.327 40.6275 10.5763 40.5839C11.6566 40.4144 12.6293 39.9154 13.4016 39.1645C13.9638 38.6074 14.4135 37.9389 14.697 37.1735"
+                                            stroke="#F4E27C" stroke-width="2" />
+                                        <path
+                                            d="M41.2593 33.0753C41.5819 32.2372 42.0756 31.5009 42.7061 30.9438C43.6202 30.0961 44.8129 29.5923 46.1229 29.5923H46.1376C49.046 29.5923 51.4118 32.0725 51.4118 35.1244C51.4118 38.1763 49.0509 40.642 46.1376 40.642H46.1229C44.7738 40.642 43.5518 40.0995 42.6231 39.2081C42.0316 38.6656 41.5672 37.968 41.2593 37.1735"
+                                            stroke="#F4E27C" stroke-width="2" />
+                                        <path
+                                            d="M30.192 18.8188C30.9643 19.313 31.6486 19.9766 32.1814 20.7953C33.7798 23.2562 33.0613 26.5357 30.5781 28.1198C28.5887 29.389 25.9442 28.8174 24.6635 26.8506C23.6419 25.2762 24.1014 23.1738 25.69 22.1614C26.9609 21.3524 28.8624 21.6043 29.4734 22.9752C29.9378 24.0167 29.3121 25.1503 28.2954 25.7994"
+                                            stroke="#F4E27C" stroke-width="2" />
+                                        <path
+                                            d="M12.3364 30.261C14.4188 23.6292 20.6657 18.8188 28.037 18.8188C29.3274 18.8188 30.5836 18.969 31.791 19.2451C37.4563 20.5579 41.9924 24.7676 43.7277 30.2125"
+                                            stroke="#F4E27C" stroke-width="2" stroke-miterlimit="10" />
+                                        <path
+                                            d="M2.0167 22.6745H7.19318V23.716H0.569824V22.6745L5.65343 14.9624H0.662698V13.9209H7.10519V14.9624L2.02159 22.6745H2.0167Z"
+                                            fill="#F4E27C" stroke="#F4E27C" stroke-width="1.14"
+                                            stroke-miterlimit="10" />
+                                        <path
+                                            d="M13.2244 13.7946H17.3108V14.6181H12.0806V13.7946L16.0986 7.70536H12.1539V6.88184H17.2424V7.70536L13.2244 13.7946Z"
+                                            fill="#F4E27C" stroke="#F4E27C" stroke-width="1.14"
+                                            stroke-miterlimit="10" />
+                                        <path
+                                            d="M2.61776 6.50404H6.1274V7.2113H1.63525V6.50404L5.08624 1.27709H1.6988V0.569824H6.06875V1.27709L2.62265 6.50404H2.61776Z"
+                                            fill="#F4E27C" stroke="#F4E27C" stroke-width="1.14"
+                                            stroke-miterlimit="10" />
+                                    </svg>
+
+                                </div>
+                                <div class="info">
+                                    <h4>Promotes better sleep</h4>
+                                    <p class="mb-0">Engineered to calm and comfort, so your little one falls asleep
+                                        faster and stays asleep stress free.</p>
+                                </div>
+                            </div>
+                            <div class="benefits-el">
+                                <div class="icon">
+                                    <svg width="34" height="48" viewBox="0 0 34 48" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <g clip-path="url(#clip0_149_19227)">
+                                            <path
+                                                d="M27.8159 4.13135H6.17992C3.11634 4.13135 0.632812 6.64809 0.632812 9.75264V41.7331C0.632812 44.8376 3.11634 47.3544 6.17992 47.3544H27.8159C30.8795 47.3544 33.363 44.8376 33.363 41.7331V9.75264C33.363 6.64809 30.8795 4.13135 27.8159 4.13135Z"
+                                                stroke="#F4E27C" stroke-width="2.85" stroke-miterlimit="10" />
+                                            <path
+                                                d="M21.6404 0.12207H12.3551C11.7793 0.12207 11.3125 0.595096 11.3125 1.1786V3.45873C11.3125 4.04223 11.7793 4.51526 12.3551 4.51526H21.6404C22.2162 4.51526 22.683 4.04223 22.683 3.45873V1.1786C22.683 0.595096 22.2162 0.12207 21.6404 0.12207Z"
+                                                fill="#F4E27C" stroke="#F4E27C" stroke-width="0.54"
+                                                stroke-miterlimit="10" />
+                                            <path
+                                                d="M23.5297 35.5252C23.5297 35.3401 23.4851 35.1956 23.396 35.0872C23.3069 34.9834 23.1866 34.9292 23.0395 34.9292C22.8925 34.9292 22.7856 34.9834 22.7009 35.0872C22.6163 35.1911 22.5762 35.3401 22.5762 35.5252C22.5762 35.7103 22.6163 35.8548 22.7009 35.9632C22.7856 36.067 22.897 36.1212 23.0395 36.1212C23.1821 36.1212 23.3069 36.067 23.396 35.9632C23.4851 35.8593 23.5297 35.7103 23.5297 35.5252Z"
+                                                fill="#F4E27C" stroke="#F4E27C" stroke-width="0.8"
+                                                stroke-miterlimit="10" />
+                                            <path
+                                                d="M18.4903 35.4756C18.0938 35.4756 17.8265 35.6291 17.6884 35.9361C17.5502 36.2432 17.4834 36.6766 17.4834 37.241C17.4834 37.8054 17.5502 38.2524 17.6884 38.5594C17.8265 38.8664 18.0893 39.0245 18.4903 39.0245C18.8913 39.0245 19.1453 38.8709 19.279 38.5594C19.4126 38.2479 19.4795 37.8099 19.4795 37.241C19.4795 36.6721 19.4126 36.2341 19.279 35.9316C19.1453 35.6291 18.8824 35.4756 18.4903 35.4756Z"
+                                                fill="#F4E27C" stroke="#F4E27C" stroke-width="0.8"
+                                                stroke-miterlimit="10" />
+                                            <path
+                                                d="M12.7652 35.4756C12.3686 35.4756 12.1013 35.6291 11.9676 35.9361C11.8295 36.2432 11.7627 36.6766 11.7627 37.241C11.7627 37.8054 11.8295 38.2524 11.9676 38.5594C12.1058 38.8664 12.3686 39.0245 12.7652 39.0245C13.1617 39.0245 13.4201 38.8709 13.5538 38.5594C13.6875 38.2479 13.7543 37.8099 13.7543 37.241C13.7543 36.6721 13.6875 36.2341 13.5538 35.9316C13.4201 35.6291 13.1573 35.4756 12.7652 35.4756Z"
+                                                fill="#F4E27C" stroke="#F4E27C" stroke-width="0.8"
+                                                stroke-miterlimit="10" />
+                                            <path
+                                                d="M26.7906 38.4644C26.6436 38.4644 26.5278 38.5185 26.4431 38.6224C26.3585 38.7262 26.3184 38.8752 26.3184 39.0603C26.3184 39.2455 26.3585 39.399 26.4431 39.5073C26.5278 39.6112 26.6436 39.6654 26.7906 39.6654C26.9377 39.6654 27.0446 39.6112 27.1337 39.5073C27.2184 39.4035 27.2629 39.2545 27.2629 39.0603C27.2629 38.8662 27.2184 38.7307 27.1337 38.6224C27.0491 38.5185 26.9332 38.4644 26.7906 38.4644Z"
+                                                fill="#F4E27C" stroke="#F4E27C" stroke-width="0.8"
+                                                stroke-miterlimit="10" />
+                                            <path
+                                                d="M24.893 8.32617H9.10712C6.71451 8.32617 4.77637 10.2902 4.77637 12.7148V39.2004C4.77637 41.625 6.71451 43.5891 9.10712 43.5891H24.8975C27.2901 43.5891 29.2282 41.625 29.2282 39.2004V12.7148C29.2282 10.2902 27.2901 8.32617 24.8975 8.32617H24.893ZM17.7731 10.3218L17.8667 19.5642L22.0192 19.5778L16.2315 31.5518L16.1335 22.3049L11.9809 22.2914L17.7731 10.3218ZM9.37445 40.4917H7.77493V35.5658H6.83481V34.1254H9.37445V40.4917ZM14.6631 39.6068C14.2621 40.1892 13.6295 40.4827 12.7651 40.4827C11.9007 40.4827 11.2591 40.1892 10.8626 39.6068C10.4661 39.0243 10.2656 38.2342 10.2656 37.2363C10.2656 36.2385 10.4661 35.4619 10.8626 34.8795C11.2591 34.3015 11.8918 34.008 12.7651 34.008C13.6384 34.008 14.2621 34.297 14.6631 34.8795C15.0641 35.4619 15.2646 36.243 15.2646 37.2363C15.2646 38.2297 15.0641 39.0243 14.6631 39.6068ZM20.3885 39.6068C19.9875 40.1892 19.3548 40.4827 18.4904 40.4827C17.6261 40.4827 16.9845 40.1892 16.5879 39.6068C16.1914 39.0243 15.9909 38.2342 15.9909 37.2363C15.9909 36.2385 16.1914 35.4619 16.5879 34.8795C16.9845 34.297 17.6171 34.008 18.4904 34.008C19.3637 34.008 19.9875 34.297 20.3885 34.8795C20.7895 35.4574 20.99 36.243 20.99 37.2363C20.99 38.2297 20.7895 39.0243 20.3885 39.6068ZM21.5647 35.5251C21.5647 35.0465 21.7029 34.6718 21.9791 34.4099C22.2553 34.148 22.6162 34.0126 23.0573 34.0126C23.4984 34.0126 23.846 34.1435 24.1177 34.4099C24.394 34.6763 24.5321 35.0465 24.5321 35.5251C24.5321 36.0037 24.394 36.3785 24.1177 36.6403C23.8415 36.9067 23.4895 37.0377 23.0573 37.0377C22.6251 37.0377 22.2509 36.9067 21.9791 36.6403C21.7029 36.3785 21.5647 36.0037 21.5647 35.5251ZM23.9395 40.4917H22.4737L25.9044 34.1074H27.3703L23.9395 40.4917ZM27.8604 40.1802C27.5886 40.4466 27.2321 40.582 26.7955 40.582C26.3589 40.582 26.0069 40.4466 25.7351 40.1802C25.4588 39.9138 25.3207 39.539 25.3207 39.0604C25.3207 38.5818 25.4588 38.2071 25.7351 37.9452C26.0113 37.6833 26.3633 37.5479 26.7955 37.5479C27.2277 37.5479 27.5886 37.6788 27.8604 37.9452C28.1322 38.2071 28.2703 38.5818 28.2703 39.0604C28.2703 39.539 28.1322 39.9138 27.8604 40.1802Z"
+                                                fill="#F4E27C" stroke="#F4E27C" stroke-width="0.8"
+                                                stroke-miterlimit="10" />
+                                        </g>
+                                        <defs>
+                                            <clipPath id="clip0_149_19227">
+                                                <rect width="34" height="48" fill="white" />
+                                            </clipPath>
+                                        </defs>
+                                    </svg>
+
+                                </div>
+                                <div class="info">
+                                    <h4>Long - lasting fast recharging</h4>
+                                    <p class="mb-0">Fast 1.5-hour charging gives you up to 7-10 hours of continuous use.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="benefits-el">
+                                <div class="icon">
+                                    <svg width="45" height="49" viewBox="0 0 45 49" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M32.1543 13.3596V30.1741C32.768 30.0618 33.4005 30.0009 34.047 30.0009C34.6935 30.0009 35.3259 30.0571 35.935 30.1741V13.3596C35.935 12.84 35.7241 12.3672 35.3822 12.0255C35.0402 11.6838 34.567 11.4731 34.047 11.4731C33.0023 11.4731 32.1543 12.3204 32.1543 13.3596Z"
+                                            stroke="#F4E27C" stroke-width="2" stroke-miterlimit="10" />
+                                        <path
+                                            d="M35.9346 16.5098V30.1739C37.3307 30.4314 38.6143 30.9697 39.7152 31.7234V16.5098C39.7152 15.9902 39.5044 15.5174 39.1624 15.1757C38.8204 14.834 38.3473 14.6187 37.8272 14.6187C36.7825 14.6187 35.9346 15.4659 35.9346 16.5098Z"
+                                            stroke="#F4E27C" stroke-width="2" stroke-miterlimit="10" />
+                                        <path
+                                            d="M28.373 16.5101V31.7237C29.4693 30.97 30.7576 30.4317 32.1537 30.1696V16.5054C32.1537 15.9858 31.9429 15.513 31.6009 15.1713C31.2589 14.8296 30.7857 14.6143 30.2657 14.6143C29.221 14.6143 28.373 15.4615 28.373 16.5054V16.5101Z"
+                                            stroke="#F4E27C" stroke-width="2" stroke-miterlimit="10" />
+                                        <path
+                                            d="M39.7105 31.7234C38.6143 30.9697 37.326 30.4314 35.9299 30.1739C35.3209 30.0616 34.6884 30.0007 34.0419 30.0007C33.3954 30.0007 32.7629 30.0569 32.1492 30.1739C30.7531 30.4314 29.4695 30.9697 28.3686 31.728V21.0645C28.3686 20.5402 28.1577 20.0721 27.8157 19.7257C27.4738 19.384 27.0006 19.1733 26.4759 19.1733C25.4312 19.1733 24.5879 20.0206 24.5879 21.0645V38.6233C24.5879 43.384 28.8183 47.2459 34.0372 47.2459C36.6795 47.2459 39.0687 46.2582 40.7834 44.6619"
+                                            stroke="#F4E27C" stroke-width="2" stroke-miterlimit="10" />
+                                        <path
+                                            d="M40.7883 44.6624C42.4607 43.1082 43.4914 40.9783 43.4914 38.6238V27.0989C43.4914 26.5793 43.2806 26.1065 42.9339 25.7648C42.5919 25.4231 42.1187 25.2124 41.5987 25.2124C40.554 25.2124 39.7061 26.0597 39.7061 27.0989V37.1398"
+                                            stroke="#F4E27C" stroke-width="2" stroke-miterlimit="10" />
+                                        <path
+                                            d="M12.3373 13.3596V30.1741C11.7236 30.0618 11.0911 30.0009 10.4446 30.0009C9.79812 30.0009 9.16567 30.0571 8.55664 30.1741V13.3596C8.55664 12.84 8.76746 12.3672 9.10945 12.0255C9.45144 11.6838 9.92461 11.4731 10.4446 11.4731C11.4893 11.4731 12.3373 12.3204 12.3373 13.3596Z"
+                                            stroke="#F4E27C" stroke-width="2" stroke-miterlimit="10" />
+                                        <path
+                                            d="M8.56094 16.5098V30.1739C7.16486 30.4314 5.88121 30.9697 4.78027 31.7234V16.5098C4.78027 15.9902 4.99109 15.5174 5.33308 15.1757C5.67508 14.834 6.14825 14.6187 6.66826 14.6187C7.71298 14.6187 8.56094 15.4659 8.56094 16.5098Z"
+                                            stroke="#F4E27C" stroke-width="2" stroke-miterlimit="10" />
+                                        <path
+                                            d="M16.1176 16.5101V31.7237C15.0213 30.97 13.733 30.4317 12.3369 30.1696V16.5054C12.3369 15.9858 12.5477 15.513 12.8897 15.1713C13.2317 14.8296 13.7049 14.6143 14.2249 14.6143C15.2696 14.6143 16.1176 15.4615 16.1176 16.5054V16.5101Z"
+                                            stroke="#F4E27C" stroke-width="2" stroke-miterlimit="10" />
+                                        <path
+                                            d="M4.78084 31.7234C5.87709 30.9697 7.16542 30.4314 8.5615 30.1739C9.17053 30.0616 9.80298 30.0007 10.4495 30.0007C11.096 30.0007 11.7285 30.0569 12.3422 30.1739C13.7382 30.4314 15.0219 30.9697 16.1228 31.728V21.0645C16.1228 20.5402 16.3336 20.0721 16.6756 19.7257C17.0176 19.384 17.4908 19.1733 18.0155 19.1733C19.0602 19.1733 19.9035 20.0206 19.9035 21.0645V38.6233C19.9035 43.384 15.6731 47.2459 10.4542 47.2459C7.81193 47.2459 5.42266 46.2582 3.70801 44.6619"
+                                            stroke="#F4E27C" stroke-width="2" stroke-miterlimit="10" />
+                                        <path
+                                            d="M3.70315 44.6624C2.03066 43.1082 1 40.9783 1 38.6238V27.0989C1 26.5793 1.21082 26.1065 1.5575 25.7648C1.89949 25.4231 2.37266 25.2124 2.89267 25.2124C3.93739 25.2124 4.78535 26.0597 4.78535 27.0989V37.1398"
+                                            stroke="#F4E27C" stroke-width="2" stroke-miterlimit="10" />
+                                        <path d="M22.2461 6.62844V0" stroke="#F4E27C" stroke-width="2"
+                                            stroke-miterlimit="10" />
+                                        <path d="M14.0194 8.80037L8.56152 4.42822" stroke="#F4E27C" stroke-width="2"
+                                            stroke-miterlimit="10" />
+                                        <path d="M29.9619 8.80037L35.4198 4.42822" stroke="#F4E27C" stroke-width="2"
+                                            stroke-miterlimit="10" />
+                                        <path d="M18.0948 7.19975L15.1387 1.16113" stroke="#F4E27C" stroke-width="2"
+                                            stroke-miterlimit="10" />
+                                        <path d="M26.5518 7.19975L29.5032 1.16113" stroke="#F4E27C" stroke-width="2"
+                                            stroke-miterlimit="10" />
+                                    </svg>
+
+                                </div>
+                                <div class="info">
+                                    <h4>Hands-free comfort</h4>
+                                    <p class="mb-0">Automatic comfort that gives both baby and parents a break.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-4 col-md-12">
+                        <div class="benefits-mid">
+                            <div class="img">
+                                <img src="assets/benefits-img.png" alt="" class="img-fluid">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-4 col-md-12">
+                        <div class="benefits-left">
+                            <div class="benefits-el">
+                                <div class="icon">
+                                    <svg width="50" height="35" viewBox="0 0 50 35" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M44.204 11.1657H39.9912L40.3196 10.124H44.204V11.1657Z" fill="#F4E27C"
+                                            stroke="#F4E27C" stroke-width="0.2" stroke-miterlimit="10" />
+                                        <path
+                                            d="M46.2484 12.9774V31.1563C46.2484 32.2475 45.3656 33.1303 44.2744 33.1303H11.8539C10.7627 33.1303 9.87988 32.2475 9.87988 31.1563V12.6136C9.87988 11.5225 10.7627 10.6396 11.8539 10.6396H36.8199"
+                                            stroke="#F4E27C" stroke-width="2" stroke-miterlimit="10" />
+                                        <path d="M35.7295 10.6396V33.1303" stroke="#F4E27C" stroke-width="2"
+                                            stroke-miterlimit="10" />
+                                        <path
+                                            d="M20.3965 10.6398V6.09157C20.3965 5.1699 21.0003 4.4248 21.7419 4.4248H34.3838C35.1254 4.4248 35.7257 5.1699 35.7257 6.09157V10.6398"
+                                            stroke="#F4E27C" stroke-width="2" stroke-miterlimit="10" />
+                                        <path d="M20.3965 33.1303V10.6396" stroke="#F4E27C" stroke-width="2"
+                                            stroke-miterlimit="10" />
+                                        <path d="M1.70215 21.8867H7.84656" stroke="#F4E27C" stroke-width="1.61"
+                                            stroke-miterlimit="10" />
+                                        <path d="M0 18.7793H6.14088" stroke="#F4E27C" stroke-width="1.61"
+                                            stroke-miterlimit="10" />
+                                        <path d="M0 24.9946H6.14088" stroke="#F4E27C" stroke-width="1.61"
+                                            stroke-miterlimit="10" />
+                                        <path
+                                            d="M12.4905 10.8446L11.4417 9.02954C11.2969 8.77882 11.3817 8.45747 11.6324 8.31269L15.9017 5.85139C16.1489 5.70661 16.4703 5.79136 16.615 6.04208L19.3906 10.8481H12.4905"
+                                            fill="#F4E27C" />
+                                        <path
+                                            d="M12.4905 10.8446L11.4417 9.02954C11.2969 8.77882 11.3817 8.45747 11.6324 8.31269L15.9017 5.85139C16.1489 5.70661 16.4703 5.79136 16.615 6.04208L19.3906 10.8481H12.4905"
+                                            stroke="#F4E27C" stroke-width="1.61" stroke-miterlimit="10" />
+                                        <path d="M13.2988 5.12388C14.6195 4.71778 16.138 5.22982 16.6606 6.10204"
+                                            stroke="#F4E27C" stroke-width="1.61" stroke-miterlimit="10" />
+                                        <path d="M11.5156 9.15321C10.9683 8.23861 11.1625 6.64601 12.2254 5.71729"
+                                            stroke="#F4E27C" stroke-width="1.61" stroke-miterlimit="10" />
+                                        <path
+                                            d="M12.2261 5.71687C11.9471 5.60034 11.7529 5.32137 11.7529 5.00002C11.7529 4.56921 12.099 4.22314 12.5298 4.22314C12.9606 4.22314 13.3067 4.56921 13.3067 5.00002C13.3067 5.0424 13.3067 5.08124 13.2961 5.12362"
+                                            stroke="#F4E27C" stroke-width="1.61" stroke-miterlimit="10" />
+                                        <path
+                                            d="M43.2024 8.96581C44.8874 8.96581 46.2534 7.59982 46.2534 5.91479C46.2534 4.22976 44.8874 2.86377 43.2024 2.86377C41.5174 2.86377 40.1514 4.22976 40.1514 5.91479C40.1514 7.59982 41.5174 8.96581 43.2024 8.96581Z"
+                                            stroke="#F4E27C" stroke-width="1.61" stroke-miterlimit="10" />
+                                        <path
+                                            d="M40.3524 3.84207C41.191 3.84207 41.8709 3.16224 41.8709 2.32362C41.8709 1.48501 41.191 0.805176 40.3524 0.805176C39.5138 0.805176 38.834 1.48501 38.834 2.32362C38.834 3.16224 39.5138 3.84207 40.3524 3.84207Z"
+                                            stroke="#F4E27C" stroke-width="1.61" stroke-miterlimit="10" />
+                                        <path
+                                            d="M47.4823 5.90066C48.3209 5.90066 49.0008 5.22083 49.0008 4.38222C49.0008 3.5436 48.3209 2.86377 47.4823 2.86377C46.6437 2.86377 45.9639 3.5436 45.9639 4.38222C45.9639 5.22083 46.6437 5.90066 47.4823 5.90066Z"
+                                            stroke="#F4E27C" stroke-width="1.61" stroke-miterlimit="10" />
+                                        <path
+                                            d="M47.4256 12.5856C47.1043 12.907 46.6664 13.0376 46.2497 12.9776C45.9601 12.9388 45.6812 12.8081 45.4587 12.5856C45.1621 12.289 44.5759 11.4344 44.2016 10.6399C44.0532 10.3291 43.9402 10.0325 43.8873 9.77826C43.8237 9.49223 43.8378 9.25917 43.9685 9.12851C44.5123 8.58469 46.8818 10.0784 47.4256 10.6187C47.9694 11.1625 47.9694 12.0453 47.4256 12.5856Z"
+                                            stroke="#F4E27C" stroke-width="1.61" stroke-miterlimit="10" />
+                                        <path
+                                            d="M41.136 9.10388C41.0124 9.54176 40.5886 10.1244 40.1366 10.6435C39.7023 11.1414 39.2397 11.5687 38.9854 11.7417C38.3498 12.169 37.4846 11.9995 37.0574 11.3639C36.9055 11.1414 36.8314 10.8942 36.8208 10.6435C36.7996 10.1774 37.015 9.71126 37.4352 9.43229C38.0708 9.005 40.6875 7.99859 41.1148 8.63422C41.1925 8.75075 41.196 8.91319 41.136 9.10388Z"
+                                            stroke="#F4E27C" stroke-width="1.61" stroke-miterlimit="10" />
+                                    </svg>
+
+                                </div>
+                                <div class="info">
+                                    <h4>Take it anywhere</h4>
+                                    <p class="mb-0">Portable to keep with you anytime, anywhere.</p>
+                                </div>
+                            </div>
+                            <div class="benefits-el">
+                                <div class="icon">
+                                    <svg width="42" height="49" viewBox="0 0 42 49" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M21.3629 45.2905C21.1696 46.0746 20.3049 46.6546 19.0535 47.0736C15.2457 48.3464 7.90946 48.1101 5.51952 47.5354C2.34548 46.7674 0.395935 43.5719 1.16931 40.4032C1.93731 37.2292 5.13284 35.2796 8.30151 36.0476C10.4229 36.5632 15.8956 39.1089 19.0535 41.6814C20.6164 42.9596 21.6153 44.2432 21.3629 45.2905Z"
+                                            stroke="#F4E27C" stroke-width="2" stroke-miterlimit="10" />
+                                        <path
+                                            d="M32.5877 47.5354C30.1978 48.1101 22.8615 48.3464 19.0537 47.0736C20.3051 46.6546 21.1697 46.0746 21.3631 45.2905C21.6155 44.2379 20.6219 42.9596 19.0537 41.6814C22.2116 39.1035 27.6843 36.5632 29.8004 36.0476C32.9744 35.2796 36.1699 37.2292 36.9326 40.4032C37.7006 43.5719 35.751 46.7674 32.5823 47.5354H32.5877Z"
+                                            stroke="#F4E27C" stroke-width="2" stroke-miterlimit="10" />
+                                        <path
+                                            d="M19.0589 36.9714C16.7925 38.5235 8.29077 34.372 6.20159 32.7017C4.01038 30.9509 3.66128 27.7554 5.41211 25.5695C7.16294 23.3837 10.3585 23.0292 12.5443 24.7854C14.0749 26.0099 17.6572 30.3064 19.0589 33.5234C18.4574 34.8983 18.2587 36.0691 18.785 36.7243C18.8602 36.821 18.9515 36.9069 19.0589 36.9767V36.9714Z"
+                                            stroke="#F4E27C" stroke-width="2" stroke-miterlimit="10" />
+                                        <path
+                                            d="M31.9106 32.7019C29.8214 34.3722 21.3304 38.5183 19.0586 36.9716C18.9512 36.9017 18.8599 36.8158 18.7847 36.7191C18.2638 36.0639 18.4625 34.8931 19.0586 33.5182C20.4604 30.3066 24.0372 26.0101 25.5732 24.7802C27.759 23.0294 30.9492 23.3785 32.7054 25.5643C34.4562 27.7502 34.1071 30.9403 31.9159 32.6965L31.9106 32.7019Z"
+                                            stroke="#F4E27C" stroke-width="2" stroke-miterlimit="10" />
+                                        <path
+                                            d="M19.0534 25.9565C24.0513 25.9565 28.103 21.9049 28.103 16.9069C28.103 11.909 24.0513 7.85742 19.0534 7.85742C14.0555 7.85742 10.0039 11.909 10.0039 16.9069C10.0039 21.9049 14.0555 25.9565 19.0534 25.9565Z"
+                                            stroke="#F4E27C" stroke-width="2" stroke-miterlimit="10" />
+                                        <path
+                                            d="M16.1374 16.1172C15.9924 16.3857 15.7776 16.6005 15.4983 16.767C15.219 16.9281 14.8914 17.0087 14.5101 17.0087C14.1288 17.0087 13.8012 16.9281 13.5112 16.767C13.2212 16.6059 12.9956 16.3696 12.8291 16.0635C12.8291 16.0527 12.8184 15.9722 12.8184 15.9614H13.1782C13.3232 16.1924 13.5112 16.4394 13.7367 16.5576C13.973 16.6757 14.2308 16.7348 14.5101 16.7348C14.7894 16.7348 15.0418 16.6757 15.2835 16.5576C15.509 16.4394 15.697 16.1924 15.8313 15.9614H16.1804C16.1804 15.9614 16.1535 16.0957 16.1374 16.1172Z"
+                                            fill="#FDFFFE" stroke="#F4E27C" stroke-miterlimit="10" />
+                                        <path
+                                            d="M25.2028 16.1172C25.0578 16.3857 24.843 16.6005 24.5637 16.767C24.2845 16.9281 23.9569 17.0087 23.5755 17.0087C23.1942 17.0087 22.8666 16.9281 22.5766 16.767C22.2866 16.6059 22.061 16.3696 21.8945 16.0635C21.8945 16.0527 21.8838 15.9722 21.8838 15.9614H22.2436C22.3886 16.1924 22.5766 16.4394 22.8022 16.5576C23.0385 16.6757 23.2963 16.7348 23.5755 16.7348C23.8548 16.7348 24.1072 16.6757 24.3489 16.5576C24.5745 16.4394 24.7624 16.1924 24.8967 15.9614H25.2458C25.2458 15.9614 25.219 16.0957 25.2028 16.1172Z"
+                                            fill="#FDFFFE" stroke="#F4E27C" stroke-miterlimit="10" />
+                                        <path
+                                            d="M22.7323 21.0049C22.4208 21.5741 21.9697 22.036 21.3735 22.3797C20.7774 22.7235 20.0792 22.9007 19.279 22.9007C18.4788 22.9007 17.7752 22.7288 17.1522 22.3797C16.5346 22.036 16.0512 21.5365 15.7075 20.8867C15.7021 20.8652 15.686 20.688 15.6807 20.6719H16.4433C16.7494 21.1606 17.1468 21.6869 17.6248 21.934C18.1297 22.1918 18.6721 22.3153 19.2629 22.3153C19.8536 22.3153 20.3961 22.1918 20.9009 21.934C21.3843 21.6869 21.7817 21.1606 22.0717 20.6719H22.8182C22.7914 20.7256 22.7645 20.9511 22.7269 21.0049H22.7323Z"
+                                            fill="#FDFFFE" stroke="#F4E27C" stroke-miterlimit="10" />
+                                        <path d="M19.1504 3.84001V0" stroke="#F4E27C" stroke-width="2"
+                                            stroke-miterlimit="10" />
+                                        <path d="M2.4209 16.7349H6.2609" stroke="#F4E27C" stroke-width="2"
+                                            stroke-miterlimit="10" />
+                                        <path d="M31.8574 16.7349H35.6921" stroke="#F4E27C" stroke-width="2"
+                                            stroke-miterlimit="10" />
+                                        <path d="M28.3828 7.57789L31.095 4.86572" stroke="#F4E27C" stroke-width="2"
+                                            stroke-miterlimit="10" />
+                                        <path d="M9.99391 7.57789L7.27637 4.86572" stroke="#F4E27C" stroke-width="2"
+                                            stroke-miterlimit="10" />
+                                    </svg>
+
+                                </div>
+                                <div class="info">
+                                    <h4>Supports caregiver well-being</h4>
+                                    <p class="mb-0">Gives parents a much-needed break from all the rocking and patting
+                                        because Sleepy Baby does it for you.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="benefits-el">
+                                <div class="icon">
+                                    <svg width="43" height="33" viewBox="0 0 43 33" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M1 4.96582V32.78" stroke="#F4E27C" stroke-width="2"
+                                            stroke-miterlimit="10" />
+                                        <path d="M41.6982 4.96582V32.78" stroke="#F4E27C" stroke-width="2"
+                                            stroke-miterlimit="10" />
+                                        <path d="M1 12.3643H41.6985" stroke="#F4E27C" stroke-width="2"
+                                            stroke-miterlimit="10" />
+                                        <path d="M1 24.5161H41.6985" stroke="#F4E27C" stroke-width="2"
+                                            stroke-miterlimit="10" />
+                                        <path d="M1 28.8452H41.6985" stroke="#F4E27C" stroke-width="2"
+                                            stroke-miterlimit="10" />
+                                        <path d="M21.209 12.3643V24.5163" stroke="#F4E27C" stroke-width="2"
+                                            stroke-miterlimit="10" />
+                                        <path d="M11.3818 12.7969V24.9528" stroke="#F4E27C" stroke-width="2"
+                                            stroke-miterlimit="10" />
+                                        <path d="M31.3584 12.3643V24.5163" stroke="#F4E27C" stroke-width="2"
+                                            stroke-miterlimit="10" />
+                                        <path
+                                            d="M9.93564 7.97768H13.9539V8.80789H8.8125V7.97768L12.7587 1.83022H8.8808V1H13.8818V1.83022L9.93564 7.97768Z"
+                                            fill="#F4E27C" stroke="#F4E27C" stroke-width="2" stroke-miterlimit="10" />
+                                        <path
+                                            d="M20.3967 8.15143H23.5688V8.80788H19.5088V8.15143L22.6278 3.29756H19.5657V2.64111H23.5157V3.29756L20.3967 8.15143Z"
+                                            fill="#F4E27C" stroke="#F4E27C" stroke-width="2" stroke-miterlimit="10" />
+                                        <path
+                                            d="M30.3799 8.24397H33.1042V8.80775H29.6172V8.24397L32.2922 4.07745H29.6627V3.51367H33.0549V4.07745L30.3799 8.24397Z"
+                                            fill="#F4E27C" stroke="#F4E27C" stroke-width="2" stroke-miterlimit="10" />
+                                    </svg>
+
+                                </div>
+                                <div class="info">
+                                    <h4>Promotes independent sleep</h4>
+                                    <p class="mb-0">Helps your baby stay asleep independently, so the whole family gets
+                                        the rest they need.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--BENEFITS SECTION -->
+
+    <!--FOOTER-->
+    <footer class="ftr">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="ftr-content">
+                        <div class="logo">
+                            <a href="index.html">
+                                <img src="assets/ftr-logo.svg" alt="">
+                            </a>
+                        </div>
+                        <a href="" class="follow-btn">
+                            follow on <span><svg width="46" height="19" viewBox="0 0 46 19" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M5.43822 8.02181C3.60344 7.63497 2.786 7.48373 2.786 6.79669C2.786 6.15069 3.339 5.82845 4.44578 5.82845C5.418 5.82845 6.12967 6.24189 6.65389 7.05205C6.69278 7.11361 6.77444 7.13565 6.84133 7.10221L8.90633 6.08761C8.92381 6.07886 8.93929 6.06672 8.95181 6.05193C8.96434 6.03714 8.97365 6.02002 8.97918 6.0016C8.98471 5.98318 8.98635 5.96386 8.98398 5.9448C8.98162 5.92575 8.97532 5.90736 8.96544 5.89077C8.10833 4.44677 6.52556 3.65637 4.44033 3.65637C1.70178 3.65637 0 4.96813 0 7.05357C0 9.26897 2.072 9.82833 3.90989 10.2152C5.747 10.6028 6.56756 10.754 6.56756 11.441C6.56756 12.1281 5.96944 12.4518 4.77633 12.4518C3.675 12.4518 2.85756 11.9624 2.36367 11.0109C2.35509 10.9942 2.34323 10.9794 2.32875 10.9672C2.31428 10.955 2.29748 10.9458 2.27934 10.94C2.26119 10.9342 2.24205 10.932 2.22301 10.9335C2.20398 10.9349 2.18544 10.9401 2.16844 10.9486L0.108889 11.9396C0.0917094 11.9481 0.0764078 11.9598 0.0638609 11.974C0.051314 11.9883 0.0417685 12.0048 0.0357715 12.0227C0.0297744 12.0405 0.0274437 12.0594 0.0289129 12.0781C0.0303821 12.0969 0.0356224 12.1151 0.0443333 12.1319C0.861778 13.7294 2.53867 14.6285 4.77867 14.6285C7.63156 14.6285 9.35589 13.338 9.35589 11.188C9.35589 9.03717 7.27378 8.41321 5.43822 8.02637V8.02105V8.02181ZM16.5029 3.65637C15.3323 3.65637 14.2979 4.05993 13.5543 4.77889C13.5077 4.82221 13.4307 4.79029 13.4307 4.72797V0.142128C13.4309 0.123408 13.4273 0.104836 13.42 0.0875015C13.4128 0.0701668 13.4021 0.0544186 13.3885 0.0411808C13.375 0.027943 13.3589 0.0174822 13.3411 0.010412C13.3234 0.00334189 13.3044 -0.000195189 13.2852 8.30719e-06H10.7014C10.6823 -0.000195189 10.6633 0.00334189 10.6455 0.010412C10.6278 0.0174822 10.6117 0.027943 10.5981 0.0411808C10.5846 0.0544186 10.5739 0.0701668 10.5666 0.0875015C10.5594 0.104836 10.5558 0.123408 10.556 0.142128V14.3769C10.556 14.456 10.6206 14.5183 10.7014 14.5183H13.2852C13.3043 14.5185 13.3233 14.515 13.3409 14.508C13.3586 14.5009 13.3747 14.4905 13.3883 14.4774C13.4018 14.4642 13.4125 14.4486 13.4198 14.4313C13.4271 14.4141 13.4308 14.3956 13.4307 14.3769V8.13201C13.4307 6.92589 14.3819 6.00097 15.6629 6.00097C16.9454 6.00097 17.8741 6.90613 17.8741 8.13201V14.3762C17.8741 14.4552 17.9379 14.5175 18.0196 14.5175H20.6033C20.6224 14.5177 20.6414 14.5142 20.6591 14.5072C20.6767 14.5002 20.6928 14.4898 20.7064 14.4766C20.7199 14.4635 20.7306 14.4478 20.7379 14.4306C20.7452 14.4133 20.7489 14.3948 20.7488 14.3762V8.13201C20.7488 5.50849 18.9801 3.65637 16.5029 3.65637ZM25.9894 3.24825C24.5871 3.24825 23.2727 3.66625 22.3292 4.26893C22.2979 4.28864 22.2756 4.31939 22.2669 4.35478C22.2582 4.39017 22.2638 4.42748 22.2826 4.45893L23.4212 6.34981C23.4632 6.41745 23.5519 6.44101 23.6211 6.39997C24.3378 5.97976 25.1591 5.76047 25.9949 5.76613C28.2497 5.76613 29.9071 7.31349 29.9071 9.35789C29.9071 11.0998 28.5802 12.3903 26.8987 12.3903C25.5282 12.3903 24.577 11.6136 24.577 10.5184C24.577 9.89141 24.8508 9.37689 25.5648 9.01361C25.5822 9.0049 25.5976 8.99277 25.61 8.97798C25.6224 8.96319 25.6316 8.94606 25.6369 8.92766C25.6422 8.90926 25.6436 8.88998 25.641 8.87103C25.6383 8.85208 25.6317 8.83387 25.6216 8.81753L24.5474 7.04901C24.53 7.02049 24.5028 6.99887 24.4707 6.9879C24.4386 6.97693 24.4035 6.97731 24.3717 6.98897C22.9328 7.50805 21.9217 8.75749 21.9217 10.434C21.9217 12.9709 23.9983 14.8648 26.8963 14.8648C30.2797 14.8648 32.7126 12.5848 32.7126 9.31457C32.7126 5.80945 29.8814 3.24825 25.9894 3.24825ZM40.2702 3.63509C38.9636 3.63509 37.7953 4.10629 36.9437 4.93241C36.9336 4.94264 36.9206 4.94966 36.9064 4.95258C36.8922 4.95549 36.8774 4.95415 36.864 4.94874C36.8505 4.94333 36.8391 4.93409 36.8311 4.92223C36.8231 4.91037 36.819 4.89644 36.8192 4.88225V3.88665C36.8193 3.86799 36.8156 3.8495 36.8083 3.83226C36.8011 3.81501 36.7903 3.79935 36.7768 3.78619C36.7633 3.77304 36.7472 3.76265 36.7295 3.75562C36.7118 3.7486 36.6929 3.74509 36.6738 3.74529H34.1577C34.1384 3.74498 34.1194 3.74844 34.1015 3.75547C34.0837 3.76249 34.0675 3.77294 34.0538 3.78619C34.0402 3.79943 34.0294 3.81522 34.0222 3.8326C34.0149 3.84999 34.0112 3.86862 34.0114 3.88741V18.1009C34.0114 18.18 34.076 18.2423 34.1577 18.2423H36.7399C36.759 18.2426 36.7781 18.2392 36.7958 18.2322C36.8136 18.2252 36.8298 18.2148 36.8434 18.2017C36.857 18.1885 36.8678 18.1728 36.8752 18.1555C36.8825 18.1382 36.8862 18.1196 36.8861 18.1009V13.4398C36.8861 13.3775 36.9631 13.3464 37.0106 13.3866C37.8591 14.1558 38.983 14.6049 40.2694 14.6049C43.3004 14.6049 45.6641 12.2193 45.6641 9.12001C45.6641 6.02073 43.2981 3.63509 40.2702 3.63509ZM39.7802 12.1972C38.0574 12.1972 36.7508 10.8642 36.7508 9.10101C36.7508 7.33781 38.0551 6.00401 39.781 6.00401C41.5077 6.00401 42.8089 7.31577 42.8089 9.10101C42.8089 10.8855 41.5248 12.1972 39.7787 12.1972H39.7802Z"
+                                        fill="#2E2E2E" />
+                                </svg>
+                            </span>
+                        </a>
+
+                        <h5>follow us</h5>
+                        <div class="social">
+                            <a href="" target="_blank">
+                                <img src="assets/ftr-icon1.png" alt="">
+                            </a>
+                            <a href="" target="_blank">
+                                <img src="assets/ftr-icon2.png" alt="">
+                            </a>
+                            <a href="" target="_blank">
+                                <img src="assets/ftr-icon3.png" alt="">
+                            </a>
+                            <a href="" target="_blank">
+                                <img src="assets/ftr-icon4.png" alt="">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="ftr-content ft-links">
+                        <h4>Quick Links</h4>
+                        <ul class="list-unstyled p-0 m-0">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="">About Us</a></li>
+                            <li><a href="">Insight</a></li>
+                            <li><a href="">Shipping & Delivery</a></li>
+                            <li><a href="">Contact Us</a></li>
+                            <li><a href="">Return & Refund Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-12 col-lg-4">
+                    <div class="ftr-content">
+                        <h3>Stay in Touch</h3>
+                        <p>Stay up to date with all things Sleepy Baby! Sign up now for a free Baby Sleep Guide.</p>
+                        <form action="">
+                            <div class="form-group">
+                                <input type="text" placeholder="Name">
+                            </div>
+                            <div class="form-group">
+                                <input type="mail" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" placeholder="Phone Number">
+                            </div>
+                            <div class="btnn-group">
+                                <input type="submit" value="Submit Now">
+                            </div>
+                        </form>
+
+                        <span>We Promise not to use your email for Spam! You can unsubscribe at any time.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="ftr-btm">
+            <div class="container">
+                <div class="row align-items-center g-4">
+                    <div class="col-12 col-md-6">
+                        <p>© 2026, <a href="index.html">Sleepy Baby</a> Powered by Shopify| <a href="">Privacy
+                                policy</a> | <a href="">Terms of
+                                service</a> | <a href="">Refund policy</a></p>
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                        <div class="ftr-btm-img">
+                            <img src="assets/ftr-pay.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!--FOOTER-->
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/1.9.0/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollToPlugin.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ModifiersPlugin.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+    <script src="assets/edit.js"></script>
+</body>
+
+</html>

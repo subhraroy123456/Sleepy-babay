@@ -1,0 +1,1152 @@
+@media(min-width: 2550px) {
+    .free-e-book-left-bg img {
+        width: 1200px;
+    }
+
+    .e-book-right {
+        max-width: 425px;
+        margin: initial;
+    }
+
+    .free-e-book-inner {
+        padding-bottom: 300px;
+    }
+
+    .e-book-left {
+        position: relative;
+        top: 250px !important;
+        left: -200px !important;
+    }
+
+    .e-book-left img {
+        width: 1000px;
+    }
+
+    .e-book-img-btm {
+        bottom: 5em;
+    }
+}
+
+@media(min-width: 1920px) {
+    .e-book-right {
+        max-width: 425px;
+        margin: initial;
+    }
+
+    .e-book-left {
+        position: relative;
+        top: 150px;
+        left: -250px;
+    }
+
+    .banner {
+        padding: 00px 0 550px;
+        position: relative;
+        z-index: 1;
+    }
+
+    .from-sleepless-night {
+        padding: 300px 0 400px;
+    }
+
+    .option-sec {
+        padding: 400px 0 300px;
+        position: relative;
+    }
+}
+
+@media(max-width: 1440px) {
+    .cart-blink-star3 {
+        left: -1em;
+    }
+
+    .cart-med-star1 {
+        position: absolute;
+        left: -2em;
+        top: -2em;
+    }
+}
+
+@media(max-width: 1399px) {
+    .conforting-btm::before {
+        height: 660px;
+    }
+
+    .about-moon img {
+        max-width: 100px;
+    }
+
+    .about-us-flex .img-left {
+        margin-right: 20px;
+    }
+
+    .about-us-flex .info {
+        flex: 3;
+    }
+
+    .cart-med-star3 {
+        position: absolute;
+        left: 2em;
+        top: 22em;
+        animation: float 6s ease-in-out infinite;
+        animation-delay: 3000ms;
+    }
+
+    .cart-med-star2 {
+        position: absolute;
+        right: 0em;
+        top: 0em;
+    }
+
+    .banner {
+        padding: 00px 0 380px;
+        position: relative;
+        z-index: 1;
+    }
+}
+
+@media(max-width: 1399px) {
+    .free-e-book-left-bg img {
+        width: 700px;
+        height: 500px;
+    }
+
+    .free-e-book-left-bg {
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    .e-book-left {
+        left: -150px;
+    }
+}
+
+@media(max-width: 1299px) {
+
+    .e-book-img-top {
+        top: 10%;
+    }
+
+    .e-book-img-btm {
+        bottom: 10%;
+    }
+
+    .free-e-book-left-bg img {
+        width: 600px;
+        height: 600px;
+    }
+}
+
+@media(max-width: 1199px) {
+    .free-e-book-inner {
+        padding-left: 15px;
+    }
+
+    .e-book-left {
+        left: -100px;
+    }
+}
+
+@media(max-width: 1024px) {
+    .e-book-img-top {
+        top: 15%;
+    }
+
+    .e-book-img-btm {
+        bottom: 12%;
+    }
+
+    .free-e-book-left-bg {
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    .free-e-book-left-bg img {
+        width: 450px;
+    }
+}
+
+@media(max-width: 880px) {
+    .free-e-book-left-bg img {
+        width: 320px;
+        height: auto;
+        object-fit: cover;
+    }
+
+    .e-book-left {
+        left: 0;
+    }
+
+    .e-book-left img {
+        max-width: 500px;
+    }
+
+    .e-book-left {
+        top: 50px;
+    }
+}
+
+@media(max-width: 1365px) {
+
+
+    .bundle-deal-items {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 15px;
+    }
+
+
+    .testimonials-section {
+        padding-left: 15px;
+    }
+}
+
+@media(max-width: 1199px) {
+
+    .scrolltotop img {
+        max-width: 100px;
+        right: 1em;
+    }
+
+    .comforting-info h3 {
+        font-size: 30px;
+        line-height: 1.3;
+    }
+
+    .ft-links {
+        margin-left: 40px;
+    }
+
+    .about-us-cloud2 {
+        top: -30%;
+    }
+
+    .about-star3 {
+        position: absolute;
+        right: 1em;
+        top: -40%;
+    }
+
+    header nav .menu ul {
+        gap: 0 35px;
+    }
+
+    header .nav-right .cart {
+        margin-left: 50px;
+    }
+}
+
+@media(max-width: 1024px) {
+    .on-tv-slide .testimonials-arrows .tv-btn-prev {
+        left: -.5em !important;
+        background: #fff;
+        z-index: 2;
+    }
+
+    .on-tv-slide .testimonials-arrows .tv-btn-next {
+        right: -1.6em !important;
+        background: #fff;
+        z-index: 2;
+    }
+
+    .blog-sigle-content h3,
+    .privacy-content h2 {
+        font-size: 32px;
+        line-height: 1.3;
+    }
+
+    .con-form-wrap {
+        padding: 40px 25px;
+    }
+
+    .comforting-info h3 {
+        font-size: 26px;
+    }
+
+    .conforting-btm::before {
+        height: 100%;
+    }
+
+    .about-star1,
+    .about-blink1 {
+        left: 0;
+    }
+
+    .about-moon img {
+        max-width: 60px;
+    }
+
+    .option-sec {
+        padding: 220px 0 200px;
+        position: relative;
+    }
+
+    .banner-btm-img-dark {
+        bottom: 100px;
+    }
+
+    .banner-right-cloud1 {
+        display: none;
+    }
+
+    .cart-box-tab-buttons {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .cart-box-tab-buttons .cart-bx-tab-btn {
+        min-width: 35%;
+    }
+
+    .cart-box-tab-buttons .cart-bx-tab-btn.active::before {
+        display: none;
+    }
+
+    .thumbnails {
+        flex-wrap: wrap;
+    }
+
+    .thumb {
+        width: 100px;
+        height: 100px;
+    }
+}
+
+@media(max-width: 991px) {
+    .top-rated-baby-product-img .video .pro-video {
+        position: absolute;
+        top: 45%;
+        left: 62%;
+        transform: translate(-50%, -52%);
+        width: 600px;
+        height: 350px;
+        z-index: -1;
+        cursor: pointer;
+    }
+
+    .top-rated-baby-product-img .video {
+        position: absolute;
+        top: 59%;
+        left: 43%;
+        transform: translate(-50%, -50%);
+        width: 600px;
+        height: auto;
+        z-index: -1;
+        cursor: pointer;
+    }
+
+    .top-rated-baby-product-img .video {
+        max-width: 452px;
+        width: 100%;
+        height: 370px;
+    }
+
+    .top-rated-baby-product-video {
+        max-width: 100%;
+    }
+
+    .top-rated-baby-product-video .img img {
+        width: 100%;
+    }
+
+    .ftr-content a.follow-btn {
+        margin: 40px 0;
+    }
+
+    .option-table-box table th h4 {
+        font-size: 18px;
+    }
+
+    .option-table-box table tbody tr td:first-child .table-flex {
+        width: 200px;
+    }
+
+    .option-table-box table th:first-child {
+        width: 200px;
+    }
+
+    .option-sec {
+        padding: 170px 0 150px;
+        position: relative;
+    }
+
+    .benefits-mid {
+        text-align: center;
+    }
+
+    .benefits-left .benefits-el {
+        min-height: auto;
+    }
+
+    .top-rated-list .info h5 {
+        font-size: 20px;
+        margin-bottom: 8px;
+    }
+
+    .top-rated-list {
+        gap: 0 20px;
+    }
+
+    .top-rated-right {
+        padding: 30px 20px 40px;
+    }
+
+    .doc-love-img {
+        top: -11em;
+    }
+
+    .top-heading h2 {
+        font-size: 35px;
+        line-height: 1.2;
+    }
+
+    .hm-cart-btm-box {
+        padding: 150px 50px;
+    }
+
+    .cart-box-btns {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .hm-cart-box h2 {
+        font-size: 40px;
+    }
+
+    .banner h1 {
+        font-size: 40px;
+        margin-top: 250px;
+    }
+
+    header .nav-right .cart {
+        margin-left: 0px;
+    }
+
+    header .bars {
+        display: block;
+        line-height: 0;
+        min-width: 50px;
+        height: 50px;
+        display: flex;
+        align-items: flex-end;
+        justify-content: center;
+        font-size: 40px;
+        line-height: 0;
+    }
+
+    header .times {
+        position: absolute;
+        left: 0;
+        top: 0;
+        display: block;
+        min-width: 50px;
+        height: 50px;
+        display: flex;
+        align-items: flex-end;
+        justify-content: center;
+        font-size: 30px;
+        color: #fff;
+    }
+
+    header .menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 300px;
+        height: 100vh;
+        overflow-y: auto;
+        background: #2c2841;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        transition: right .5s ease-in-out;
+    }
+
+    header.show .menu {
+        right: 0;
+    }
+
+    header .menu ul {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        margin-top: 70px !important;
+    }
+
+    header .menu ul li {
+        width: 100%;
+    }
+
+    header .menu ul li a {
+        padding: 12px 15px;
+        line-height: 0;
+        width: 100%;
+        border-bottom: 1px solid #eeeeee11;
+        color: #fff;
+    }
+
+    header nav .menu ul li a {
+        color: #fff;
+    }
+
+    header .menu ul li:last-child a {
+        border: 0;
+    }
+
+    .testi-cloud1 {
+        top: -6em;
+    }
+}
+
+
+
+@media(max-width: 767px) {
+    .brand-mobile-wrap {
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px 10px;
+        justify-content: center;
+    }
+
+    .brand-mobile-wrap .brand-img {
+        justify-self: center;
+        align-self: center;
+    }
+
+    .brand-mobile-wrap .brand-img img {
+        width: 100px;
+    }
+
+    .e-book-img-top {
+        display: none;
+    }
+
+    .free-e-book {
+        position: relative;
+        background: url(e-book-bg-texture.png) no-repeat;
+        background-size: cover;
+        background-position: center;
+        padding: 40px 0;
+    }
+
+    .e-book-right {
+        padding: 0 15px;
+        margin-top: 20px;
+    }
+
+    .free-e-book-inner {
+        padding: 0px;
+    }
+
+    .e-book-left {
+        margin-top: -220px;
+    }
+
+    .free-e-book-left-bg {
+        position: initial;
+        left: 0;
+        top: 0;
+        transform: initial;
+    }
+
+    .on-tv-star1,
+    .on-tv-star2,
+    .on-tv-star1-blink,
+    .on-tv-star2-blink,
+    .on-tv-cloud1,
+    .on-tv-cloud2 {
+        display: none;
+    }
+
+    .on-tv-slide {
+        margin-top: -30px !important;
+    }
+
+    .baby-product-cloud4,
+    .baby-product-cloud3,
+    .baby-product-cloud2,
+    .baby-product-cloud1,
+    .baby-pro-star1,
+    .baby-pro-star2,
+    .baby-pro-star3,
+    .baby-pro-star4 {
+        display: none;
+    }
+
+    .top-rated-baby-product-img .video-ply-btn {
+        position: absolute;
+        top: 48%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        cursor: pointer;
+    }
+
+    .top-rated-baby-product-img .video .pro-video {
+        position: absolute;
+        top: 44%;
+        left: 62%;
+        transform: translate(-50%, -52%);
+        width: 420px;
+        height: auto;
+        z-index: -1;
+        cursor: pointer;
+    }
+
+    .top-rated-baby-product-img .video-ply-btn {
+        top: 44%;
+    }
+
+    .top-rated-baby-product-img .video {
+        position: absolute;
+        top: 61%;
+    }
+
+    .top-rated-baby-product-img .video {
+        max-width: 340px;
+        width: 100%;
+        height: 300px;
+    }
+
+    .top-rated-baby-product {
+        padding: 400px 0 80px;
+    }
+
+    .about-pg-sec1 {
+        padding-top: 0 !important;
+    }
+
+    .terms-banner h1 {
+        line-height: 2.5 !important;
+    }
+
+    .privacy-content {
+        margin-top: -120px;
+    }
+
+    .privacy {
+        padding: 40px 0;
+    }
+
+    .privacy-content table td:first-child {
+        width: 1000px;
+    }
+
+    .privacy-content {
+        padding: 40px 20px;
+    }
+
+    .purchase-now-sec2 {
+        padding-bottom: 50px;
+    }
+
+    .purchase-doctor-love-sec {
+        padding-bottom: 430px;
+    }
+
+    .blog-sigle-content h3,
+    .privacy-content h2 {
+        font-size: 26px;
+        margin-bottom: 20px;
+    }
+
+    .faq-top {
+        text-align: left;
+    }
+
+    .benefits-logo-sec .port-moon {
+        display: initial;
+    }
+
+    .faq-pg-section .top-heading h3,
+    .faq-top h4 {
+        font-size: 18px;
+        line-height: 1.5;
+    }
+
+
+
+    .benefits-logo-sec {
+        padding-bottom: 50px !important;
+    }
+
+    .benefit-pg-cloud1,
+    .benefit-pg-cloud2,
+    .benefit-pg-cloud3,
+    .benefit-pg-cloud4,
+    .benefit-pg-cloud5,
+    .benefit-pg-cloud6,
+    .benefit-pg-cloud7,
+    .benefit-pg-blink1,
+    .benefit-pg-blink2,
+    .benefit-pg-blink3,
+    .benefit-pg-blink4,
+    .benefit-pg-blink5,
+    .benefit-pg-blink6,
+    .benefit-pg-blink7 {
+        display: none;
+    }
+
+    .brand-blink,
+    .port-cloud1,
+    .brand-cloud {
+        display: none;
+    }
+
+    .brand-logo-sec {
+        padding-bottom: 100px;
+    }
+
+    .brand-logo-box {
+        margin-top: -50px;
+    }
+
+    .brand-logo-box {
+        clip-path: initial;
+        background: #fff;
+        box-shadow: 5px 5px 50px 0 #1D1D1D1C;
+        border-radius: 20px;
+    }
+
+    .option-table-box table tbody td p {
+        font-size: 14px;
+    }
+
+    .top-rated-left .top-heading {
+        margin-bottom: 30px;
+    }
+
+    .comforting-touch {
+        padding: 40px 0;
+    }
+
+    .comforting-content {
+        padding: 20px;
+        border: 1px solid #F4E27C;
+        box-shadow: 0 4px 80px 0 #00000014;
+        border-radius: 42px;
+        background: #fff;
+    }
+
+    .conforting-btm::before {
+        display: none;
+    }
+
+    /* .conforting-btm {
+        background: #f5f5f5;
+        border-radius: 20px;
+        position: initial;
+    } */
+
+    .testi-content,
+    .option-table-box {
+        border-radius: 20px;
+    }
+
+    .top-rated-right {
+        border-radius: 20px;
+    }
+
+    .scrolltotop {
+        right: 1em;
+    }
+
+    .right-slider-btns {
+        margin-left: initial;
+    }
+
+    .thumb,
+    .thumb.active {
+        border-radius: 20px;
+    }
+
+    .main-image {
+        border-radius: 20px;
+    }
+
+    .ftr-content h3 {
+        font-size: 26px;
+    }
+
+    .ftr-btm p,
+    .ftr-btm-img {
+        text-align: center;
+    }
+
+    .ft-links {
+        margin-left: 0;
+    }
+
+    .ftr {
+        padding: 250px 0 0px;
+        margin-top: -100px;
+    }
+
+    .blog-section {
+        padding: 40px 0;
+    }
+
+    .testi-cloud2,
+    .testi-cloud1 {
+        display: none;
+    }
+
+    .about-us-section .top-heading h2 {
+        margin-bottom: 10px;
+    }
+
+    .about-moon img {
+        max-width: 100%;
+    }
+
+    .about-us-flex {
+        flex-direction: column;
+        gap: 30px 0;
+    }
+
+    .about-us-section {
+        padding: 40px 0;
+    }
+
+    .about-us-cloud1,
+    .about-us-cloud2,
+    .about-us-cloud3,
+    .about-us-cloud4,
+    .about-blink1,
+    .about-blink2,
+    .about-star1,
+    .about-star2,
+    .about-star3 {
+        display: none;
+    }
+
+    .option-sec {
+        padding: 170px 0 150px;
+        position: relative;
+    }
+
+    .testimonials-right {
+        margin-top: 60px;
+    }
+
+    .testimonials-section {
+        padding: 20px 15px;
+    }
+
+    .testimonials-section .top-heading {
+        margin-bottom: 30px;
+    }
+
+    .benefits-section {
+        padding: 140px 0 20px;
+    }
+
+    .benefits-left .benefits-el .info h4 {
+        font-size: 20px;
+    }
+
+    .benefits-star2,
+    .benefits-star3,
+    .benefits-star1,
+    .benefits-blink-star2,
+    .benefits-blink-star {
+        display: none;
+    }
+
+    .right-btn {
+        padding-left: 30px;
+    }
+
+    .top-rated-right-button {
+        text-align: center;
+    }
+
+    .right-btn-icon {
+        left: 50%;
+        transform: translateX(-50%);
+        text-align: center;
+    }
+
+    .top-rated-left .top-heading h2 {
+        text-align: center;
+    }
+
+    .top-rated-section {
+        padding: 0px 0 40px;
+    }
+
+    .benefits-cloud1,
+    .benefits-cloud2,
+    .port-cloud2 {
+        display: none;
+    }
+
+    .doc-love-star1,
+    .doc-love-star2,
+    .doc-love-star3,
+    .doc-love-star4,
+    .doc-love-star5,
+    .doc-love-star2,
+    .doc-love-star3,
+    .doc-love-cloud1,
+    .doc-love-cloud2,
+    .doc-love-cloud3,
+    .doc-love-cloud4,
+    .doc-love-cloud5,
+    .doc-love-cloud6,
+    .doc-love-blink-star1,
+    .doc-love-blink-star2,
+    .doc-love-blink-star3,
+    .doc-love-blink-star4,
+    .doc-love-blink-star5,
+    .doc-love-blink-star6,
+    .doc-love-blink-star7 {
+        display: none;
+    }
+
+    .doc-love-img-content p {
+        font-size: 14px;
+    }
+
+    .content-btm h5 {
+        font-size: 16px;
+    }
+
+    .content-btm h6 {
+        font-size: 14px;
+        line-height: 1.4;
+    }
+
+    .doc-love-img-content {
+        padding: 0 30px;
+    }
+
+    .doc-love-img {
+        top: -12em;
+    }
+
+    .from-sleepless-night {
+        padding: 300px 0 230px;
+    }
+
+    .top-heading h2 {
+        font-size: 28px;
+    }
+
+    .sleepless-nights-top {
+        margin-bottom: 60px;
+    }
+
+    .cart-tab-cloud1,
+    .cart-tab-cloud2,
+    .cart-tab-cloud3,
+    .cart-tab-cloud4,
+    .cart-med-star6,
+    .cart-med-star5,
+    .cart-med-star4,
+    .cart-med-star3,
+    .cart-med-star2,
+    .cart-med-star1,
+    .cart-blink-star4,
+    .cart-blink-star3,
+    .cart-blink-star2,
+    .cart-blink-star1 {
+        display: none;
+    }
+
+    .port-cloud1,
+    .port-moon {
+        display: none;
+    }
+
+    .hm-cart-btm-box-outer {
+        filter: drop-shadow(5px 5px 50px #f4d01617) !important;
+    }
+
+    .box-right-flex h6 {
+        margin-left: 10px;
+    }
+
+    .hm-cart-box h2 {
+        font-size: 28px;
+        margin-bottom: 10px;
+    }
+
+    .hm-cart-box-right h3 {
+        font-size: 26px;
+    }
+
+    .cart-box-tab-buttons {
+        gap: 10px;
+    }
+
+    .cart-box-tab-buttons .cart-bx-tab-btn {
+        height: 40px;
+    }
+
+    .hm-cart-btm-box {
+        clip-path: initial;
+        border-radius: 20px;
+        padding: 50px 20px 20px;
+        margin: 40px 0px 0;
+    }
+
+    .hm-cart-box {
+        background: #f5f5f5;
+        border-radius: 20px;
+        padding: 0 10px;
+    }
+
+    .hm-cart-box-right {
+        padding: 90px 0px 200px;
+    }
+
+    .portfolio-gallery {
+        top: 40px;
+        left: 0;
+    }
+
+    .hm-cart-box::before {
+        display: none;
+    }
+
+    .banner h1 em {
+        font-size: 45px;
+    }
+
+    .banner-right-cloud1,
+    .banner-right-cloud2,
+    .banner-right-cloud3,
+    .banner-right-cloud4,
+    .banner-right-star3,
+    .banner-left-star1,
+    .banner-left-star2,
+    .banner-left-star3,
+    .banner-right-star2,
+    .banner-right-star1 {
+        display: none;
+    }
+
+    .banner h1 {
+        font-size: 32px;
+        margin-top: 250px;
+    }
+
+    .about-pg-sec {
+        padding-bottom: 10px !important;
+    }
+
+    .about-pg-sec .brand-logo-box-outer {
+        margin-top: -60px;
+    }
+
+    .about-pg-sec2 {
+        padding: 40px 0 20px;
+    }
+}
+
+
+@media(max-width: 575px) {
+    .top-rated-baby-product-img .video .pro-video {
+        width: 350px;
+    }
+
+    .top-rated-baby-product-img .video {
+        width: initial;
+        max-width: initial;
+        height: initial;
+    }
+
+    .top-rated-baby-product-img .video svg {
+        width: 30px;
+    }
+
+    .top-rated-baby-product-img .video img {
+        width: 100%;
+    }
+
+    .faq-top .right {
+        min-width: 30px;
+        height: 30px;
+    }
+
+    .faq-top h4 {
+        max-width: 370px;
+    }
+
+    .option-sec {
+        padding: 120px 0 100px;
+        position: relative;
+    }
+
+    .home-add-to-cart-sec {
+        margin-top: -50px;
+    }
+
+    .banner-btm-img-dark {
+        display: none;
+    }
+
+    .doc-love-moon {
+        display: none;
+    }
+
+    header nav .logo img {
+        max-width: 220px;
+    }
+
+    .banner-btm-img-dark {
+        bottom: 127px;
+    }
+
+    .banner {
+        padding: 0 0 220px;
+    }
+
+    .banner-btm-cloud {
+        bottom: -5em;
+    }
+}
+
+@media(min-width: 490px) and (max-width: 575px) {
+    .top-rated-baby-product-img .video {
+        width: 370px;
+        top: 55%;
+    }
+
+
+    .top-rated-baby-product-img .video-ply-btn {
+        top: 50%;
+    }
+
+    .top-rated-baby-product-img .video .pro-video {
+        width: 440px;
+    }
+}
+
+@media(min-width: 400px) and (max-width: 489px) {
+    .top-rated-baby-product-img .video {
+        max-width: 300px;
+        width: 100%;
+        top: 56%;
+    }
+
+    .top-rated-baby-product-img .video .pro-video {
+        width: 360px;
+    }
+}
+
+@media(min-width: 340px) and (max-width: 399px) {
+    .top-rated-baby-product-img .video {
+        max-width: 240px;
+        width: 100%;
+        top: 56%;
+    }
+
+    .top-rated-baby-product-img .video .pro-video {
+        width: 280px;
+    }
+}
+
+@media(max-width: 400px) {
+    .banner-btm-img-dark {
+        bottom: 75px;
+    }
+}

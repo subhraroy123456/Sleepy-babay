@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sleepy Baby</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css">
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/responsive.css">
+</head>
+
+<body>
+
+    <div class="scrolltotop">
+        <img src="assets/to-top.png" alt="">
+    </div>
+
+    <!--HEADER SECTION-->
+    <header>
+        <div class="header-img">
+            <img src="assets/header-img.png" alt="">
+        </div>
+        <nav>
+            <div class="container container-flex">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="assets/logo-header.svg" alt="">
+                    </a>
+                </div>
+
+                <div class="nav-right">
+                    <div class="menu">
+                        <ul class="list-unstyled p-0 m-0">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="">Purchase now</a></li>
+                            <li><a href="">Insight</a></li>
+                            <li><a href="">Benefits</a></li>
+                            <li><a href="">FAQs</a></li>
+                            <li><a href="">Contact</a></li>
+                        </ul>
+                        <div class="times">
+                            <iconify-icon icon="material-symbols:close-rounded"></iconify-icon>
+                        </div>
+                    </div>
+                    <div class="bars">
+                        <iconify-icon icon="prime:bars"></iconify-icon>
+                    </div>
+                    <div class="cart">
+                        <a href=""><svg width="35" height="35" viewBox="0 0 35 35" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M17.5 19.4906C15.9822 19.4924 14.5107 18.9681 13.336 18.0068C12.1614 17.0456 11.3563 15.7069 11.0578 14.2188C11.034 14.062 11.0446 13.9019 11.0888 13.7497C11.133 13.5974 11.2098 13.4566 11.3138 13.3369C11.4178 13.2173 11.5467 13.1217 11.6913 13.0568C11.836 12.9918 11.993 12.9591 12.1515 12.9609C12.4121 12.9572 12.6655 13.0465 12.866 13.213C13.0665 13.3794 13.201 13.6119 13.2453 13.8688C13.4513 14.8519 13.9893 15.7343 14.7691 16.3676C15.5488 17.0009 16.5228 17.3466 17.5273 17.3466C18.5319 17.3466 19.5058 17.0009 20.2856 16.3676C21.0653 15.7343 21.6034 14.8519 21.8094 13.8688C21.8536 13.6119 21.9881 13.3794 22.1887 13.213C22.3892 13.0465 22.6425 12.9572 22.9031 12.9609C23.0617 12.9591 23.2187 12.9918 23.3633 13.0568C23.508 13.1217 23.6368 13.2173 23.7408 13.3369C23.8449 13.4566 23.9217 13.5974 23.9659 13.7497C24.0101 13.9019 24.0207 14.062 23.9969 14.2188C23.6966 15.7162 22.8834 17.062 21.6975 18.0243C20.5116 18.9866 19.0272 19.5052 17.5 19.4906Z"
+                                    fill="#342E4A" />
+                                <path
+                                    d="M27.2346 33.9063H7.76582C7.32076 33.9068 6.88024 33.8168 6.47106 33.6418C6.06187 33.4667 5.69258 33.2102 5.38564 32.8879C5.0787 32.5656 4.84054 32.1843 4.68563 31.7671C4.53073 31.3498 4.46232 30.9054 4.48457 30.4609L5.37051 11.6047C5.40718 10.7593 5.769 9.96081 6.38042 9.37588C6.99185 8.79095 7.8056 8.46483 8.65176 8.46563H26.3486C27.1948 8.46483 28.0085 8.79095 28.62 9.37588C29.2314 9.96081 29.5932 10.7593 29.6299 11.6047L30.5158 30.4609C30.5381 30.9054 30.4697 31.3498 30.3148 31.7671C30.1599 32.1843 29.9217 32.5656 29.6148 32.8879C29.3078 33.2102 28.9385 33.4667 28.5293 33.6418C28.1202 33.8168 27.6796 33.9068 27.2346 33.9063ZM8.65176 10.6641C8.36168 10.6641 8.08348 10.7793 7.87836 10.9844C7.67324 11.1895 7.55801 11.4677 7.55801 11.7578L6.67207 30.5703C6.66466 30.7185 6.68746 30.8666 6.73909 31.0057C6.79073 31.1448 6.87012 31.2719 6.97243 31.3793C7.07474 31.4867 7.19784 31.5722 7.33423 31.6306C7.47063 31.6889 7.61747 31.7189 7.76582 31.7188H27.2346C27.3829 31.7189 27.5298 31.6889 27.6662 31.6306C27.8026 31.5722 27.9257 31.4867 28.028 31.3793C28.1303 31.2719 28.2097 31.1448 28.2613 31.0057C28.3129 30.8666 28.3357 30.7185 28.3283 30.5703L27.4424 11.7141C27.4424 11.424 27.3272 11.1458 27.122 10.9407C26.9169 10.7355 26.6387 10.6203 26.3486 10.6203L8.65176 10.6641Z"
+                                    fill="#342E4A" />
+                                <path
+                                    d="M24.0625 9.57031H21.875V7.65625C21.875 6.49593 21.4141 5.38313 20.5936 4.56266C19.7731 3.74219 18.6603 3.28125 17.5 3.28125C16.3397 3.28125 15.2269 3.74219 14.4064 4.56266C13.5859 5.38313 13.125 6.49593 13.125 7.65625V9.57031H10.9375V7.65625C10.9375 5.91577 11.6289 4.24657 12.8596 3.01586C14.0903 1.78515 15.7595 1.09375 17.5 1.09375C19.2405 1.09375 20.9097 1.78515 22.1404 3.01586C23.3711 4.24657 24.0625 5.91577 24.0625 7.65625V9.57031Z"
+                                    fill="#342E4A" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!--HEADER SECTION-->
+
+    <!--BANNER SECTION-->
+    <section class="banner benefits-banner purchase-banner terms-banner">
+        <div class="banner-right-star3">
+            <img src="assets/banner-hang-star-right3.png" alt="">
+        </div>
+        <div class="banner-right-cloud1">
+            <img src="assets/banner-cloud-left1.png" alt="">
+        </div>
+        <div class="banner-blink-star1">
+            <img src="assets/banner-right-star1.png" alt="">
+        </div>
+        <div class="banner-blink-left1">
+            <img src="assets/banner-blink-star1.png" alt="">
+        </div>
+        <div class="banner-inner">
+            <div class="banner-blink-left2">
+                <img src="assets/banner-blink-left-star2.png" alt="">
+            </div>
+            <div class="banner-blink-left3">
+                <img src="assets/banner-blink-left-star3.png" alt="">
+            </div>
+            <div class="banner-blink-star2">
+                <img src="assets/banner-right-star2.png" alt="">
+            </div>
+            <div class="banner-blink-star3">
+                <img src="assets/banner-right-star3.png" alt="">
+            </div>
+            <div class="banner-right-cloud2">
+                <img src="assets/banner-cloud-left2.png" alt="">
+            </div>
+            <div class="banner-right-cloud3">
+                <img src="assets/banner-cloud-right2.png" alt="">
+            </div>
+            <div class="banner-right-cloud4">
+                <img src="assets/banner-cloud-right1.png" alt="">
+            </div>
+            <div class="banner-left-star1">
+                <img src="assets/banner-hang-star-left1.png" alt="">
+            </div>
+            <div class="banner-left-star2">
+                <img src="assets/banner-hang-star-left2.png" alt="">
+            </div>
+            <div class="banner-left-star3">
+                <img src="assets/banner-hang-star-left3.png" alt="">
+            </div>
+            <div class="banner-right-star2">
+                <img src="assets/banner-hang-star-right2.png" alt="">
+            </div>
+            <div class="banner-right-star1">
+                <img src="assets/banner-hang-star-right1.png" alt="">
+            </div>
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <h1>Privacy Policy</h1>
+                        <ul class="list-unstyled p-0 m-0">
+                            <li><a href="index.html">Home</a></li>
+                            <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                    <path fill="currentColor"
+                                        d="M10.376 9.176a.6.6 0 0 1 .849 0l2.4 2.4a.6.6 0 0 1 0 .848l-2.4 2.4a.6.6 0 0 1-.85-.848L12.353 12l-1.976-1.976a.6.6 0 0 1 0-.848" />
+                                </svg></li>
+                            <li>Privacy Policy</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- <div class="banner-video">
+            <video src="assets/banner-video.mp4" muted loop autoplay playsinline></video>
+        </div> -->
+        <div class="banner-btm-img-dark">
+            <img src="assets/benefit-bg-cloud.png" alt="">
+        </div>
+        <div class="banner-btm-cloud">
+            <div class="marquee1">
+                <div class="cloud-img">
+                    <img src="assets/banner-white-cloud-btm.png" alt="">
+                </div>
+                <div class="cloud-img">
+                    <img src="assets/banner-white-cloud-btm.png" alt="">
+                </div>
+                <div class="cloud-img">
+                    <img src="assets/banner-white-cloud-btm.png" alt="">
+                </div>
+                <div class="cloud-img">
+                    <img src="assets/banner-white-cloud-btm.png" alt="">
+                </div>
+                <div class="cloud-img">
+                    <img src="assets/banner-white-cloud-btm.png" alt="">
+                </div>
+                <div class="cloud-img">
+                    <img src="assets/banner-white-cloud-btm.png" alt="">
+                </div>
+                <div class="cloud-img">
+                    <img src="assets/banner-white-cloud-btm.png" alt="">
+                </div>
+                <div class="cloud-img">
+                    <img src="assets/banner-white-cloud-btm.png" alt="">
+                </div>
+                <div class="cloud-img">
+                    <img src="assets/banner-white-cloud-btm.png" alt="">
+                </div>
+                <div class="cloud-img">
+                    <img src="assets/banner-white-cloud-btm.png" alt="">
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!--BANNER SECTION-->
+
+    <!--PRIVACY POLICY-->
+    <section class="privacy">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="privacy-content">
+                        <p>Last updated: July 24, 2025</p>
+                        <p>This Privacy Policy describes how Sleepy Baby (the "Site", "we", "us", or "our") collects,
+                            uses, and discloses your personal information when you visit, use our services, or make a
+                            purchase from www.sleepybaby.com (the "Site") or otherwise communicate with us regarding the
+                            Site (collectively, the "Services"). For purposes of this Privacy Policy, "you" and "your"
+                            means you as the user of the Services, whether you are a customer, website visitor, or
+                            another individual whose information we have collected pursuant to this Privacy Policy.
+
+                        </p>
+                        <p>Please read this Privacy Policy carefully.</p>
+
+                        <h2>Changes to This Privacy Policy
+                        </h2>
+
+                        <p>We may update this Privacy Policy from time to time, including to reflect changes to our
+                            practices or for other operational, legal, or regulatory reasons. We will post the revised
+                            Privacy Policy on the Site, update the "Last updated" date and take any other steps required
+                            by applicable law.
+
+                        </p>
+
+                        <h2>How We Collect and Use Your Personal Information
+                        </h2>
+
+                        <p>To provide the Services, we collect and have collected over the past 12 months personal
+                            information about you from a variety of sources, as set out below. The information that we
+                            collect and use varies depending on how you interact with us.
+
+                        </p>
+
+                        <p>In addition to the specific uses set out below, we may use information we collect about you
+                            to communicate with you, provide or improve or improve the Services, comply with any
+                            applicable legal obligations, enforce any applicable terms of service, and to protect or
+                            defend the Services, our rights, and the rights of our users or others.
+
+                        </p>
+
+                        <h2>What Personal Information We Collect
+                        </h2>
+                        <p>The types of personal information we obtain about you depends on how you interact with our
+                            Site and use our Services. When we use the term "personal information", we are referring to
+                            information that identifies, relates to, describes or can be associated with you. The
+                            following sections describe the categories and specific types of personal information we
+                            collect.
+
+                        </p>
+
+                        <h2>Information We Collect Directly from You
+                        </h2>
+
+                        <p>Information that you directly submit to us through our Services may include:</p>
+
+                        <ul>
+                            <li><b>Contact details</b> including your name, address, phone number, and email.</li>
+                            <li><b>Order information</b> including your name, billing address, shipping address, payment
+                                confirmation, email address, and phone number.
+                            </li>
+                            <li><b>Account information</b> including your username, password, security questions and
+                                other information used for account security purposes.
+                            </li>
+                            <li><b>Shopping information</b> including the items you view, put in your cart, saved into
+                                your account like loyalty points, reviews, referrals or gift cards, or purchases.
+                                <ul>
+                                    <li>Loyalty points/product reviews/referrals/gift cards saved
+                                    </li>
+                                </ul>
+                            </li>
+                            <li><b>Customer support information</b> including the information you choose to include in
+                                communications with us, for example, when sending a message through the Services.
+                            </li>
+                        </ul>
+
+                        <p>Some features of the Services may require you to directly provide us with certain information
+                            about yourself. You may elect not to provide this information, but doing so may prevent you
+                            from using or accessing these features.
+
+                        </p>
+
+                        <h2>Information We Collect about Your Usage
+                        </h2>
+                        <p>We may also automatically collect certain information about your interaction with the
+                            Services ("Usage Data"). To do this, we may use cookies, pixels and similar technologies
+                            ("Cookies"). Usage Data may include information about how you access and use our Site and
+                            your account, including device information, browser information, information about your
+                            network connection, your IP address and other information regarding your interaction with
+                            the Services.
+
+                        </p>
+
+                        <h2>Information We Obtain from Third Parties
+                        </h2>
+                        <p>Finally, we may obtain information about you from third parties, including from vendors and
+                            service providers who may collect information on our behalf, such as:
+
+                        </p>
+                        <ul>
+                            <li>Companies who support our Site and Services, such as Shopify.
+                            </li>
+                            <li>Our payment processors, who collect payment information (e.g., bank account, credit or
+                                debit card information, billing address) to process your payment in order to fulfill
+                                your orders and provide you with products or services you have requested, in order to
+                                perform our contract with you.
+
+                            </li>
+                            <li>When you visit our Site, open or click on emails we send you, or interact with our
+                                Services or advertisements, we, or third parties we work with, may automatically collect
+                                certain information using online tracking technologies such as pixels, web beacons,
+                                software developer kits, third-party libraries, and cookies.
+
+                            </li>
+
+                        </ul>
+
+                        <p>Any information we obtain from third parties will be treated in accordance with this Privacy
+                            Policy. Also see the section below, Third Party Websites and Links.
+
+                        </p>
+
+                        <h2>How We Use Your Personal Information
+                        </h2>
+
+                        <ul>
+                            <li><b>Providing Products and Services.</b> We use your personal information to provide you
+                                with the Services in order to perform our contract with you, including to process your
+                                payments, fulfill your orders, to send notifications to you related to your account,
+                                purchases, returns, exchanges or other transactions, to create, maintain and otherwise
+                                manage your account, to arrange for shipping, facilitate any returns and exchanges and
+                                other features and functionalities related to your account. We may also enhance your
+                                shopping experience by enabling Shopify to match your account with other Shopify
+                                services that you may choose to use. In this case, Shopify will process your information
+                                as set forth in its Privacy Policy and Consumer Privacy Policy.
+                            </li>
+                            <li><b>Marketing and Advertising.</b> We may use your personal information for marketing and
+                                promotional purposes, such as to send marketing, advertising and promotional
+                                communications by email, text message or postal mail, and to show you advertisements for
+                                products or services. This may include using your personal information to better tailor
+                                the Services and advertising on our Site and other websites. If you are an EEA resident,
+                                the legal basis for these data processing activities is our legitimate interest in
+                                selling our products, according to Art. 6 (1) (f) GDPR.
+                            </li>
+                            <li><b>Security and Fraud Prevention.</b> We use your personal information to detect,
+                                investigate
+                                or take action regarding possible fraudulent, illegal or malicious activity. If you
+                                choose to use the Services and register an account, you are responsible for keeping your
+                                account credentials safe. We highly recommend that you do not share your username,
+                                password, or other access details with anyone else. If you believe your account has been
+                                compromised, please contact us immediately. If you are an EEA resident, the legal basis
+                                for these data processing activities is our legitimate interest in keeping our website
+                                secure for you and other customers, according to Art. 6 (1) (f) GDPR.
+                            </li>
+                            <li><b>Communicating with You and Service Improvement.</b> We use your personal information
+                                to
+                                provide you with customer support and improve our Services. This is in our legitimate
+                                interests in order to be responsive to you, to provide effective services to you, and to
+                                maintain our business relationship with you according to Art. 6 (1) (f) GDPR.
+                            </li>
+                        </ul>
+
+                        <h2>Cookies</h2>
+                        <p>Like many websites, we use Cookies on our Site. For specific information about the Cookies
+                            that we use related to powering our store with Shopify, see
+                            <a href="https://www.shopify.com/legal/cookies."
+                                target="_blank">https://www.shopify.com/legal/cookies.</a> We use Cookies to power and
+                            improve our Site and our
+                            Services (including to remember your actions and preferences), to run analytics and better
+                            understand user interaction with the Services (in our legitimate interests to administer,
+                            improve and optimize the Services). We may also permit third parties and services providers
+                            to use Cookies on our Site to better tailor the services, products and advertising on our
+                            Site and other websites.
+
+                        </p>
+
+                        <p>Most browsers automatically accept Cookies by default, but you can choose to set your browser
+                            to remove or reject Cookies through your browser controls. Please keep in mind that removing
+                            or blocking Cookies can negatively impact your user experience and may cause some of the
+                            Services, including certain features and general functionality, to work incorrectly or no
+                            longer be available. Additionally, blocking Cookies may not completely prevent how we share
+                            information with third parties such as our advertising partners.
+
+                        </p>
+
+                        <p>Please note that while your browser may allow you to transmit a “do not track” signal, like
+                            many websites, our Site is not designed to respond to such signals. To learn more about “do
+                            not track” signals, you can visit <a href="http://www.allaboutdnt.com/."
+                                target="_blank">http://www.allaboutdnt.com/.</a>
+
+                        </p>
+
+                        <h2>How We Disclose Personal Information
+                        </h2>
+                        <p>In certain circumstances, we may disclose your personal information to third parties for
+                            contract fulfillment purposes, legitimate purposes and other reasons subject to this Privacy
+                            Policy. Such circumstances may include:
+
+                        </p>
+                        <ul>
+                            <li>With vendors or other third parties who perform services on our behalf (e.g., IT
+                                management, payment processing, data analytics, customer support, cloud storage,
+                                fulfillment and shipping).
+                            </li>
+                            <li>With business and marketing partners to provide services and advertise to you. Our
+                                business and marketing partners will use your information in accordance with their own
+                                privacy notices.
+                            </li>
+                            <li>When you direct, request us or otherwise consent to our disclosure of certain
+                                information to third parties, such as to ship you products or through your use of social
+                                media widgets or login integrations, with your consent.
+                            </li>
+                            <li>With our affiliates or otherwise within our corporate group, in our legitimate interests
+                                to run a successful business.
+                            </li>
+                            <li>In connection with a business transaction such as a merger or bankruptcy, to comply with
+                                any applicable legal obligations (including to respond to subpoenas, search warrants and
+                                similar requests), to enforce any applicable terms of service, and to protect or defend
+                                the Services, our rights, and the rights of our users or others.
+                            </li>
+                        </ul>
+
+                        <p>We have in the past 12 months disclosed the following categories of personal information and
+                            sensitive personal information about users for the purposes set out above in "How we Collect
+                            and Use your Personal Information" and "How we Disclose Personal Information":
+
+                        </p>
+
+                        <div class="table-responsive">
+                            <table class="table">
+                                <thead>
+                                    <tr>
+                                        <th>Category</th>
+                                        <th>Categories of Recipients</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                            <ul>
+                                                <li>Identifiers such as basic contact details and certain order and
+                                                    account information</li>
+                                                <li>Personal information categories listed in the California Customer
+                                                    Records statute such as basic contact details and certain order and
+                                                    account information</li>
+                                                <li>Commercial information such as order information, shopping
+                                                    information and customer support information</li>
+                                                <li>Internet or other similar network activity, such as Usage Data</li>
+                                                <li>Geolocation data such as locations determined by an IP address or
+                                                    other technical measures</li>
+                                            </ul>
+                                        </td>
+
+                                        <td>
+                                            <ul>
+                                                <li>Vendors and third parties who perform services on our behalf (such
+                                                    as Internet service providers, payment processors, fulfillment
+                                                    partners, customer support partners and data analytics providers)
+                                                </li>
+                                                <li>Business and marketing partners</li>
+                                                <li>Affiliates</li>
+                                            </ul>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <p>We do not use or disclose sensitive personal information without your consent or for the
+                            purposes of inferring characteristics about you.
+
+                        </p>
+
+                        <p>With your consent we share personal information for the purpose of engaging in advertising
+                            and marketing activities, as follows.
+
+                        </p>
+
+                        <h2>User Generated Content
+                        </h2>
+
+                        <p>The Services may enable you to post product reviews and other user-generated content. If you
+                            choose to submit user generated content to any public area of the Services, this content
+                            will be public and accessible by anyone.
+
+                        </p>
+
+                        <p>We do not control who will have access to the information that you choose to make available
+                            to others, and cannot ensure that parties who have access to such information will respect
+                            your privacy or keep it secure. We are not responsible for the privacy or security of any
+                            information that you make publicly available, or for the accuracy, use or misuse of any
+                            information that you disclose or receive from third parties.
+
+                        </p>
+
+                        <h2>Third Party Websites and Links
+                        </h2>
+
+                        <p>Our Site may provide links to websites or other online platforms operated by third parties.
+                            If you follow links to sites not affiliated or controlled by us, you should review their
+                            privacy and security policies and other terms and conditions. We do not guarantee and are
+                            not responsible for the privacy or security of such sites, including the accuracy,
+                            completeness, or reliability of information found on these sites. Information you provide on
+                            public or semi-public venues, including information you share on third-party social
+                            networking platforms may also be viewable by other users of the Services and/or users of
+                            those third-party platforms without limitation as to its use by us or by a third party. Our
+                            inclusion of such links does not, by itself, imply any endorsement of the content on such
+                            platforms or of their owners or operators, except as disclosed on the Services.
+
+                        </p>
+
+                        <h2>Children's Data
+                        </h2>
+
+                        <p>The Services are not intended to be used by children, and we do not knowingly collect any
+                            personal information about children. If you are the parent or guardian of a child who has
+                            provided us with their personal information, you may contact us using the contact details
+                            set out below to request that it be deleted.
+
+                        </p>
+
+                        <p>As of the Effective Date of this Privacy Policy, we do not have actual knowledge that we
+                            “share” or “sell” (as those terms are defined in applicable law) personal information of
+                            individuals under 16 years of age.
+
+                        </p>
+
+                        <h2>Security and Retention of Your Information
+                        </h2>
+                        <p>Please be aware that no security measures are perfect or impenetrable, and we cannot
+                            guarantee “perfect security.” In addition, any information you send to us may not be secure
+                            while in transit. We recommend that you do not use insecure channels to communicate
+                            sensitive or confidential information to us.
+
+                        </p>
+
+                        <p>How long we retain your personal information depends on different factors, such as whether we
+                            need the information to maintain your account, to provide the Services, comply with legal
+                            obligations, resolve disputes or enforce other applicable contracts and policies.
+
+                        </p>
+
+                        <h2>Your Rights
+                        </h2>
+
+                        <p>Depending on where you live, you may have some or all of the rights listed below in relation
+                            to your personal information. However, these rights are not absolute, may apply only in
+                            certain circumstances and, in certain cases, we may decline your request as permitted by
+                            law.
+
+                        </p>
+                        <ul>
+                            <li><b>Right to Access / Know:</b> You may have a right to request access to personal
+                                information
+                                that we hold about you, including details relating to the ways in which we use and share
+                                your information.
+                            </li>
+                            <li><b>Right to Delete:</b> You may have a right to request that we delete personal
+                                information we maintain about you.
+                            </li>
+                            <li><b>Right to Correct:</b> You may have a right to request that we correct inaccurate
+                                personal
+                                information we maintain about you.
+
+                            </li>
+                            <li><b>Right of Portability:</b> You may have a right to receive a copy of the personal
+                                information
+                                we hold about you and to request that we transfer it to a third party, in certain
+                                circumstances and with certain exceptions.
+                            </li>
+                            <li><b>Right to Opt out of Sale or Sharing or Targeted Advertising:</b> You may have a right
+                                to direct us not to "sell" or "share" your personal information or to opt out of the
+                                processing of your personal information for purposes considered to be "targeted
+                                advertising", as defined in applicable privacy laws. Please note that if you visit our
+                                Site with the Global Privacy Control opt-out preference signal enabled, depending on
+                                where you are, we will automatically treat this as a request to opt-out of the "sale" or
+                                "sharing" of information for the device and browser that you use to visit the Site.
+                            </li>
+                            <li><b>Restriction of Processing:</b> You may have the right to ask us to stop or restrict
+                                our
+                                processing of personal information.
+                            </li>
+                            <li><b>Withdrawal of Consent:</b> Where we rely on consent to process your personal
+                                information, you may have the right to withdraw this consent.
+                            </li>
+                            <li>
+                                <b>Appeal:</b> You may have a right to appeal our decision if we decline to process your
+                                request. You can do so by replying directly to our denial.
+
+                            </li>
+                            <li><b>Managing Communication Preferences:</b> We may send you promotional emails, and you
+                                may opt
+                                out of receiving these at any time by using the unsubscribe option displayed in our
+                                emails to you. If you opt out, we may still send you non-promotional emails, such as
+                                those about your account or orders that you have made.
+                            </li>
+                        </ul>
+
+                        <p>You may exercise any of these rights where indicated on our Site or by contacting us using
+                            the contact details provided below.
+
+                        </p>
+
+                        <p>We will not discriminate against you for exercising any of these rights. We may need to
+                            collect information from you to verify your identity, such as your email address or account
+                            information, before providing a substantive response to the request. In accordance with
+                            applicable laws, you may designate an authorized agent to make requests on your behalf to
+                            exercise your rights. Before accepting such a request from an agent, we will require that
+                            the agent provide proof you have authorized them to act on your behalf, and we may need you
+                            to verify your identity directly with us. We will respond to your request in a timely manner
+                            as required under applicable law.
+
+                        </p>
+
+
+                        <h2>Complaints
+                        </h2>
+
+                        <p>If you have complaints about how we process your personal information, please contact us
+                            using the contact details provided below. If you are not satisfied with our response to your
+                            complaint, depending on where you live you may have the right to appeal our decision by
+                            contacting us using the contact details set out below, or lodge your complaint with your
+                            local data protection authority. For the EEA, you can find a list of the responsible data
+                            protection supervisory authorities <a
+                                href="https://www.edpb.europa.eu/about-edpb/about-edpb/members_en"
+                                target="_blank">here</a>.
+
+                        </p>
+
+                        <h2>International Users
+                        </h2>
+                        <p>Please note that we may transfer, store and process your personal information outside the
+                            country you live in. Your personal information is also processed by staff and third party
+                            service providers and partners in these countries.
+
+                        </p>
+                        <p>If we transfer your personal information out of Europe, we will rely on recognized transfer
+                            mechanisms like the European Commission's Standard Contractual Clauses, or any equivalent
+                            contracts issued by the relevant competent authority of the UK, as relevant, unless the data
+                            transfer is to a country that has been determined to provide an adequate level of
+                            protection.
+
+                        </p>
+
+                        <h2>Contact</h2>
+                        <p>Should you have any questions about our privacy practices or this Privacy Policy, or if you
+                            would like to exercise any of the rights available to you, please call or email us at
+                            admin@sleepybaby.com or contact us at 17216 Saticoy St #327, Van Nuys, CA, 91406, US.
+
+                        </p>
+
+                        <p>For the purpose of applicable data protection laws and if not explicitly stated otherwise, we
+                            are the data controller of your personal information.
+
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--PRIVACY POLICY-->
+
+
+
+
+    <!--FOOTER-->
+    <footer class="ftr">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="ftr-content">
+                        <div class="logo">
+                            <a href="index.html">
+                                <img src="assets/ftr-logo.svg" alt="">
+                            </a>
+                        </div>
+                        <a href="" class="follow-btn">
+                            follow on <span><svg width="46" height="19" viewBox="0 0 46 19" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M5.43822 8.02181C3.60344 7.63497 2.786 7.48373 2.786 6.79669C2.786 6.15069 3.339 5.82845 4.44578 5.82845C5.418 5.82845 6.12967 6.24189 6.65389 7.05205C6.69278 7.11361 6.77444 7.13565 6.84133 7.10221L8.90633 6.08761C8.92381 6.07886 8.93929 6.06672 8.95181 6.05193C8.96434 6.03714 8.97365 6.02002 8.97918 6.0016C8.98471 5.98318 8.98635 5.96386 8.98398 5.9448C8.98162 5.92575 8.97532 5.90736 8.96544 5.89077C8.10833 4.44677 6.52556 3.65637 4.44033 3.65637C1.70178 3.65637 0 4.96813 0 7.05357C0 9.26897 2.072 9.82833 3.90989 10.2152C5.747 10.6028 6.56756 10.754 6.56756 11.441C6.56756 12.1281 5.96944 12.4518 4.77633 12.4518C3.675 12.4518 2.85756 11.9624 2.36367 11.0109C2.35509 10.9942 2.34323 10.9794 2.32875 10.9672C2.31428 10.955 2.29748 10.9458 2.27934 10.94C2.26119 10.9342 2.24205 10.932 2.22301 10.9335C2.20398 10.9349 2.18544 10.9401 2.16844 10.9486L0.108889 11.9396C0.0917094 11.9481 0.0764078 11.9598 0.0638609 11.974C0.051314 11.9883 0.0417685 12.0048 0.0357715 12.0227C0.0297744 12.0405 0.0274437 12.0594 0.0289129 12.0781C0.0303821 12.0969 0.0356224 12.1151 0.0443333 12.1319C0.861778 13.7294 2.53867 14.6285 4.77867 14.6285C7.63156 14.6285 9.35589 13.338 9.35589 11.188C9.35589 9.03717 7.27378 8.41321 5.43822 8.02637V8.02105V8.02181ZM16.5029 3.65637C15.3323 3.65637 14.2979 4.05993 13.5543 4.77889C13.5077 4.82221 13.4307 4.79029 13.4307 4.72797V0.142128C13.4309 0.123408 13.4273 0.104836 13.42 0.0875015C13.4128 0.0701668 13.4021 0.0544186 13.3885 0.0411808C13.375 0.027943 13.3589 0.0174822 13.3411 0.010412C13.3234 0.00334189 13.3044 -0.000195189 13.2852 8.30719e-06H10.7014C10.6823 -0.000195189 10.6633 0.00334189 10.6455 0.010412C10.6278 0.0174822 10.6117 0.027943 10.5981 0.0411808C10.5846 0.0544186 10.5739 0.0701668 10.5666 0.0875015C10.5594 0.104836 10.5558 0.123408 10.556 0.142128V14.3769C10.556 14.456 10.6206 14.5183 10.7014 14.5183H13.2852C13.3043 14.5185 13.3233 14.515 13.3409 14.508C13.3586 14.5009 13.3747 14.4905 13.3883 14.4774C13.4018 14.4642 13.4125 14.4486 13.4198 14.4313C13.4271 14.4141 13.4308 14.3956 13.4307 14.3769V8.13201C13.4307 6.92589 14.3819 6.00097 15.6629 6.00097C16.9454 6.00097 17.8741 6.90613 17.8741 8.13201V14.3762C17.8741 14.4552 17.9379 14.5175 18.0196 14.5175H20.6033C20.6224 14.5177 20.6414 14.5142 20.6591 14.5072C20.6767 14.5002 20.6928 14.4898 20.7064 14.4766C20.7199 14.4635 20.7306 14.4478 20.7379 14.4306C20.7452 14.4133 20.7489 14.3948 20.7488 14.3762V8.13201C20.7488 5.50849 18.9801 3.65637 16.5029 3.65637ZM25.9894 3.24825C24.5871 3.24825 23.2727 3.66625 22.3292 4.26893C22.2979 4.28864 22.2756 4.31939 22.2669 4.35478C22.2582 4.39017 22.2638 4.42748 22.2826 4.45893L23.4212 6.34981C23.4632 6.41745 23.5519 6.44101 23.6211 6.39997C24.3378 5.97976 25.1591 5.76047 25.9949 5.76613C28.2497 5.76613 29.9071 7.31349 29.9071 9.35789C29.9071 11.0998 28.5802 12.3903 26.8987 12.3903C25.5282 12.3903 24.577 11.6136 24.577 10.5184C24.577 9.89141 24.8508 9.37689 25.5648 9.01361C25.5822 9.0049 25.5976 8.99277 25.61 8.97798C25.6224 8.96319 25.6316 8.94606 25.6369 8.92766C25.6422 8.90926 25.6436 8.88998 25.641 8.87103C25.6383 8.85208 25.6317 8.83387 25.6216 8.81753L24.5474 7.04901C24.53 7.02049 24.5028 6.99887 24.4707 6.9879C24.4386 6.97693 24.4035 6.97731 24.3717 6.98897C22.9328 7.50805 21.9217 8.75749 21.9217 10.434C21.9217 12.9709 23.9983 14.8648 26.8963 14.8648C30.2797 14.8648 32.7126 12.5848 32.7126 9.31457C32.7126 5.80945 29.8814 3.24825 25.9894 3.24825ZM40.2702 3.63509C38.9636 3.63509 37.7953 4.10629 36.9437 4.93241C36.9336 4.94264 36.9206 4.94966 36.9064 4.95258C36.8922 4.95549 36.8774 4.95415 36.864 4.94874C36.8505 4.94333 36.8391 4.93409 36.8311 4.92223C36.8231 4.91037 36.819 4.89644 36.8192 4.88225V3.88665C36.8193 3.86799 36.8156 3.8495 36.8083 3.83226C36.8011 3.81501 36.7903 3.79935 36.7768 3.78619C36.7633 3.77304 36.7472 3.76265 36.7295 3.75562C36.7118 3.7486 36.6929 3.74509 36.6738 3.74529H34.1577C34.1384 3.74498 34.1194 3.74844 34.1015 3.75547C34.0837 3.76249 34.0675 3.77294 34.0538 3.78619C34.0402 3.79943 34.0294 3.81522 34.0222 3.8326C34.0149 3.84999 34.0112 3.86862 34.0114 3.88741V18.1009C34.0114 18.18 34.076 18.2423 34.1577 18.2423H36.7399C36.759 18.2426 36.7781 18.2392 36.7958 18.2322C36.8136 18.2252 36.8298 18.2148 36.8434 18.2017C36.857 18.1885 36.8678 18.1728 36.8752 18.1555C36.8825 18.1382 36.8862 18.1196 36.8861 18.1009V13.4398C36.8861 13.3775 36.9631 13.3464 37.0106 13.3866C37.8591 14.1558 38.983 14.6049 40.2694 14.6049C43.3004 14.6049 45.6641 12.2193 45.6641 9.12001C45.6641 6.02073 43.2981 3.63509 40.2702 3.63509ZM39.7802 12.1972C38.0574 12.1972 36.7508 10.8642 36.7508 9.10101C36.7508 7.33781 38.0551 6.00401 39.781 6.00401C41.5077 6.00401 42.8089 7.31577 42.8089 9.10101C42.8089 10.8855 41.5248 12.1972 39.7787 12.1972H39.7802Z"
+                                        fill="#2E2E2E" />
+                                </svg>
+                            </span>
+                        </a>
+
+                        <h5>follow us</h5>
+                        <div class="social">
+                            <a href="" target="_blank">
+                                <img src="assets/ftr-icon1.png" alt="">
+                            </a>
+                            <a href="" target="_blank">
+                                <img src="assets/ftr-icon2.png" alt="">
+                            </a>
+                            <a href="" target="_blank">
+                                <img src="assets/ftr-icon3.png" alt="">
+                            </a>
+                            <a href="" target="_blank">
+                                <img src="assets/ftr-icon4.png" alt="">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="ftr-content ft-links">
+                        <h4>Quick Links</h4>
+                        <ul class="list-unstyled p-0 m-0">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="">About Us</a></li>
+                            <li><a href="">Insight</a></li>
+                            <li><a href="">Shipping & Delivery</a></li>
+                            <li><a href="">Contact Us</a></li>
+                            <li><a href="">Return & Refund Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-12 col-lg-4">
+                    <div class="ftr-content">
+                        <h3>Stay in Touch</h3>
+                        <p>Stay up to date with all things Sleepy Baby! Sign up now for a free Baby Sleep Guide.</p>
+                        <form action="">
+                            <div class="form-group">
+                                <input type="text" placeholder="Name">
+                            </div>
+                            <div class="form-group">
+                                <input type="mail" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" placeholder="Phone Number">
+                            </div>
+                            <div class="btnn-group">
+                                <input type="submit" value="Submit Now">
+                            </div>
+                        </form>
+
+                        <span>We Promise not to use your email for Spam! You can unsubscribe at any time.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="ftr-btm">
+            <div class="container">
+                <div class="row align-items-center g-4">
+                    <div class="col-12 col-md-6">
+                        <p>© 2026, <a href="index.html">Sleepy Baby</a> Powered by Shopify| <a href="">Privacy
+                                policy</a> | <a href="">Terms of
+                                service</a> | <a href="">Refund policy</a></p>
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                        <div class="ftr-btm-img">
+                            <img src="assets/ftr-pay.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!--FOOTER-->
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/1.9.0/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollToPlugin.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ModifiersPlugin.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+    <script src="assets/edit.js"></script>
+</body>
+
+</html>

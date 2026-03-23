@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sleepy Baby</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css">
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/responsive.css">
+</head>
+
+<body>
+
+    <div class="scrolltotop">
+        <img src="assets/to-top.png" alt="">
+    </div>
+
+    <!--HEADER SECTION-->
+    <header>
+        <div class="header-img">
+            <img src="assets/header-img.png" alt="">
+        </div>
+        <nav>
+            <div class="container container-flex">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="assets/logo-header.svg" alt="">
+                    </a>
+                </div>
+
+                <div class="nav-right">
+                    <div class="menu">
+                        <ul class="list-unstyled p-0 m-0">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="">Purchase now</a></li>
+                            <li><a href="">Insight</a></li>
+                            <li><a href="">Benefits</a></li>
+                            <li><a href="">FAQs</a></li>
+                            <li><a href="">Contact</a></li>
+                        </ul>
+                        <div class="times">
+                            <iconify-icon icon="material-symbols:close-rounded"></iconify-icon>
+                        </div>
+                    </div>
+                    <div class="bars">
+                        <iconify-icon icon="prime:bars"></iconify-icon>
+                    </div>
+                    <div class="cart">
+                        <a href=""><svg width="35" height="35" viewBox="0 0 35 35" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M17.5 19.4906C15.9822 19.4924 14.5107 18.9681 13.336 18.0068C12.1614 17.0456 11.3563 15.7069 11.0578 14.2188C11.034 14.062 11.0446 13.9019 11.0888 13.7497C11.133 13.5974 11.2098 13.4566 11.3138 13.3369C11.4178 13.2173 11.5467 13.1217 11.6913 13.0568C11.836 12.9918 11.993 12.9591 12.1515 12.9609C12.4121 12.9572 12.6655 13.0465 12.866 13.213C13.0665 13.3794 13.201 13.6119 13.2453 13.8688C13.4513 14.8519 13.9893 15.7343 14.7691 16.3676C15.5488 17.0009 16.5228 17.3466 17.5273 17.3466C18.5319 17.3466 19.5058 17.0009 20.2856 16.3676C21.0653 15.7343 21.6034 14.8519 21.8094 13.8688C21.8536 13.6119 21.9881 13.3794 22.1887 13.213C22.3892 13.0465 22.6425 12.9572 22.9031 12.9609C23.0617 12.9591 23.2187 12.9918 23.3633 13.0568C23.508 13.1217 23.6368 13.2173 23.7408 13.3369C23.8449 13.4566 23.9217 13.5974 23.9659 13.7497C24.0101 13.9019 24.0207 14.062 23.9969 14.2188C23.6966 15.7162 22.8834 17.062 21.6975 18.0243C20.5116 18.9866 19.0272 19.5052 17.5 19.4906Z"
+                                    fill="#342E4A" />
+                                <path
+                                    d="M27.2346 33.9063H7.76582C7.32076 33.9068 6.88024 33.8168 6.47106 33.6418C6.06187 33.4667 5.69258 33.2102 5.38564 32.8879C5.0787 32.5656 4.84054 32.1843 4.68563 31.7671C4.53073 31.3498 4.46232 30.9054 4.48457 30.4609L5.37051 11.6047C5.40718 10.7593 5.769 9.96081 6.38042 9.37588C6.99185 8.79095 7.8056 8.46483 8.65176 8.46563H26.3486C27.1948 8.46483 28.0085 8.79095 28.62 9.37588C29.2314 9.96081 29.5932 10.7593 29.6299 11.6047L30.5158 30.4609C30.5381 30.9054 30.4697 31.3498 30.3148 31.7671C30.1599 32.1843 29.9217 32.5656 29.6148 32.8879C29.3078 33.2102 28.9385 33.4667 28.5293 33.6418C28.1202 33.8168 27.6796 33.9068 27.2346 33.9063ZM8.65176 10.6641C8.36168 10.6641 8.08348 10.7793 7.87836 10.9844C7.67324 11.1895 7.55801 11.4677 7.55801 11.7578L6.67207 30.5703C6.66466 30.7185 6.68746 30.8666 6.73909 31.0057C6.79073 31.1448 6.87012 31.2719 6.97243 31.3793C7.07474 31.4867 7.19784 31.5722 7.33423 31.6306C7.47063 31.6889 7.61747 31.7189 7.76582 31.7188H27.2346C27.3829 31.7189 27.5298 31.6889 27.6662 31.6306C27.8026 31.5722 27.9257 31.4867 28.028 31.3793C28.1303 31.2719 28.2097 31.1448 28.2613 31.0057C28.3129 30.8666 28.3357 30.7185 28.3283 30.5703L27.4424 11.7141C27.4424 11.424 27.3272 11.1458 27.122 10.9407C26.9169 10.7355 26.6387 10.6203 26.3486 10.6203L8.65176 10.6641Z"
+                                    fill="#342E4A" />
+                                <path
+                                    d="M24.0625 9.57031H21.875V7.65625C21.875 6.49593 21.4141 5.38313 20.5936 4.56266C19.7731 3.74219 18.6603 3.28125 17.5 3.28125C16.3397 3.28125 15.2269 3.74219 14.4064 4.56266C13.5859 5.38313 13.125 6.49593 13.125 7.65625V9.57031H10.9375V7.65625C10.9375 5.91577 11.6289 4.24657 12.8596 3.01586C14.0903 1.78515 15.7595 1.09375 17.5 1.09375C19.2405 1.09375 20.9097 1.78515 22.1404 3.01586C23.3711 4.24657 24.0625 5.91577 24.0625 7.65625V9.57031Z"
+                                    fill="#342E4A" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!--HEADER SECTION-->
+
+    <!--BANNER SECTION-->
+    <section class="banner benefits-banner purchase-banner blog-pg-banner blog-single-banner">
+        <div class="banner-right-star3">
+            <img src="assets/banner-hang-star-right3.png" alt="">
+        </div>
+        <div class="banner-right-cloud1">
+            <img src="assets/banner-cloud-left1.png" alt="">
+        </div>
+        <div class="banner-blink-star1">
+            <img src="assets/banner-right-star1.png" alt="">
+        </div>
+        <div class="banner-blink-left1">
+            <img src="assets/banner-blink-star1.png" alt="">
+        </div>
+        <div class="banner-inner">
+            <div class="banner-blink-left2">
+                <img src="assets/banner-blink-left-star2.png" alt="">
+            </div>
+            <div class="banner-blink-left3">
+                <img src="assets/banner-blink-left-star3.png" alt="">
+            </div>
+            <div class="banner-blink-star2">
+                <img src="assets/banner-right-star2.png" alt="">
+            </div>
+            <div class="banner-blink-star3">
+                <img src="assets/banner-right-star3.png" alt="">
+            </div>
+            <div class="banner-right-cloud2">
+                <img src="assets/banner-cloud-left2.png" alt="">
+            </div>
+            <div class="banner-right-cloud3">
+                <img src="assets/banner-cloud-right2.png" alt="">
+            </div>
+            <div class="banner-right-cloud4">
+                <img src="assets/banner-cloud-right1.png" alt="">
+            </div>
+            <div class="banner-left-star1">
+                <img src="assets/banner-hang-star-left1.png" alt="">
+            </div>
+            <div class="banner-left-star2">
+                <img src="assets/banner-hang-star-left2.png" alt="">
+            </div>
+            <div class="banner-left-star3">
+                <img src="assets/banner-hang-star-left3.png" alt="">
+            </div>
+            <div class="banner-right-star2">
+                <img src="assets/banner-hang-star-right2.png" alt="">
+            </div>
+            <div class="banner-right-star1">
+                <img src="assets/banner-hang-star-right1.png" alt="">
+            </div>
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <h1>Calm Nights Ahead—Helping Your 6 Month Old Master Self-Soothing
+                        </h1>
+                        <ul class="list-unstyled p-0 m-0">
+                            <li><a href="index.html">Home</a></li>
+                            <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                    <path fill="currentColor"
+                                        d="M10.376 9.176a.6.6 0 0 1 .849 0l2.4 2.4a.6.6 0 0 1 0 .848l-2.4 2.4a.6.6 0 0 1-.85-.848L12.353 12l-1.976-1.976a.6.6 0 0 1 0-.848" />
+                                </svg></li>
+                            <li>Calm Nights Ahead—Helping Your 6 Month Old Mast...</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- <div class="banner-video">
+            <video src="assets/banner-video.mp4" muted loop autoplay playsinline></video>
+        </div> -->
+        <div class="banner-btm-img-dark">
+            <img src="assets/benefit-bg-cloud.png" alt="">
+        </div>
+        <div class="banner-btm-cloud">
+            <div class="marquee1">
+                <div class="cloud-img">
+                    <img src="assets/banner-white-cloud-btm.png" alt="">
+                </div>
+                <div class="cloud-img">
+                    <img src="assets/banner-white-cloud-btm.png" alt="">
+                </div>
+                <div class="cloud-img">
+                    <img src="assets/banner-white-cloud-btm.png" alt="">
+                </div>
+                <div class="cloud-img">
+                    <img src="assets/banner-white-cloud-btm.png" alt="">
+                </div>
+                <div class="cloud-img">
+                    <img src="assets/banner-white-cloud-btm.png" alt="">
+                </div>
+                <div class="cloud-img">
+                    <img src="assets/banner-white-cloud-btm.png" alt="">
+                </div>
+                <div class="cloud-img">
+                    <img src="assets/banner-white-cloud-btm.png" alt="">
+                </div>
+                <div class="cloud-img">
+                    <img src="assets/banner-white-cloud-btm.png" alt="">
+                </div>
+                <div class="cloud-img">
+                    <img src="assets/banner-white-cloud-btm.png" alt="">
+                </div>
+                <div class="cloud-img">
+                    <img src="assets/banner-white-cloud-btm.png" alt="">
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!--BANNER SECTION-->
+
+    <!--OUR BENEFIT-->
+    <section class="brand-logo-sec benefits-logo-sec con-sec2 single-blog-sec2">
+        <div class="container">
+            <div class="benefit-pg-cloud1">
+                <img src="assets/benefit-sec-cloud1.png" alt="">
+            </div>
+            <!-- <div class="benefit-pg-cloud2">
+                <img src="assets/benefit-sec-cloud2.png" alt="">
+            </div>
+            <div class="benefit-pg-cloud3">
+                <img src="assets/benefit-sec-cloud2.png" alt="">
+            </div> -->
+            <div class="benefit-pg-cloud4">
+                <img src="assets/benefit-sec-cloud-lg.png" alt="">
+            </div>
+            <div class="benefit-pg-cloud5">
+                <img src="assets/benefit-sec-cloud3.png" alt="">
+            </div>
+
+            <div class="benefit-pg-cloud7">
+                <img src="assets/benefit-sec-cloud5.png" alt="">
+            </div>
+            <div class="benefit-pg-blink1">
+                <img src="assets/cart-blink.png" alt="">
+            </div>
+            <div class="benefit-pg-blink2">
+                <img src="assets/cart-blink.png" alt="">
+            </div>
+            <div class="benefit-pg-blink3">
+                <img src="assets/cart-blink.png" alt="">
+            </div>
+            <div class="benefit-pg-blink4">
+                <img src="assets/cart-blink.png" alt="">
+            </div>
+            <div class="benefit-pg-blink5">
+                <img src="assets/cart-blink.png" alt="">
+            </div>
+            <div class="benefit-pg-blink6">
+                <img src="assets/cart-blink.png" alt="">
+            </div>
+            <div class="benefit-pg-blink7">
+                <img src="assets/cart-blink.png" alt="">
+            </div>
+            <div class="row">
+                <div class="col-12">
+                    <div class="brand-logo-box-outer">
+                        <div class="port-cloud1">
+                            <img src="assets/cart-dark-cloud1.png" alt="">
+                            <div class="port-moon">
+                                <img src="assets/cart-cloud-moon.png" alt="">
+                            </div>
+                        </div>
+                        <div class="top-heading">
+                            <h2>Calm Nights Ahead—Helping Your 6 Month Old Master Self-Soothing
+                            </h2>
+
+                        </div>
+                        <div class="date">
+                            <h6>December 16, 2025</h6>
+                            <h6>Gary Harutyunyan</h6>
+                        </div>
+
+
+                        <div class="blog-sigle-content">
+                            <img src="assets/blog-single-img.webp" alt="" class="img-fluid">
+
+                            <h3>Why Your 6 Month Old is Ready to Learn Self-Soothing
+                            </h3>
+
+                            <p><b>6 month old self soothing</b> is your baby's ability to calm themselves and fall
+                                asleep
+                                independently, without needing you to rock, feed, or hold them. If you're tired of
+                                bouncing your baby to sleep, you're not alone. But the good news is that 6 months is an
+                                ideal age to start teaching this valuable skill.
+
+                            </p>
+
+                            <p><b>Quick Guide to 6 Month Old Self-Soothing:</b>
+
+                            </p>
+
+                            <ul>
+                                <li><b>What it means:</b> Your baby can fall asleep on their own and reconnect sleep
+                                    cycles without your help.
+                                </li>
+                                <li><b>Why now:</b> At 6 months, most babies are developmentally ready—their startle
+                                    reflex has faded, they can roll over, and they can sleep for longer stretches.
+                                </li>
+                                <li><b>How to start:</b> Create a consistent bedtime routine, optimize the sleep
+                                    environment, and put your baby down drowsy but awake.
+                                </li>
+                                <li><b>Expected timeline:</b> With consistency, you may see progress in 3 days to 3
+                                    weeks.
+                                </li>
+                                <li><b>Key techniques:</b> Gradual withdrawal methods, timed check-ins, and responding
+                                    to
+                                    genuine distress while allowing brief fussing.
+                                </li>
+                            </ul>
+
+                            <p>Self-soothing is a life skill that fosters emotional regulation and independence. At this
+                                age, your baby's sleep patterns are maturing, and they are beginning to understand
+                                predictable routines, making them primed to learn. This doesn't mean ignoring their
+                                needs; it means teaching them calming strategies while remaining responsive to genuine
+                                distress.
+
+                            </p>
+
+                            <p>The journey involves meeting basic needs, establishing routines, and gradually letting
+                                them practice. While traditional methods like shushing are common, modern sleep aids can
+                                support this process. Safe, low-decibel white noise machines can create a calming
+                                environment. Rhythmic tapping devices that mimic a parent's gentle pat can also provide
+                                consistent comfort, allowing your baby to learn to settle themselves.
+
+                            </p>
+
+                            <p>I'm Gary Harutyunyan, and as a father who struggled with sleepless nights, I created the
+                                Sleepy Baby to help my own child learn 6 month old self soothing. Our device combines
+                                rhythmic patting with soothing sounds to support babies on their journey to independent
+                                sleep, giving families the rest they need.
+
+                            </p>
+
+
+                            <img src="assets/blog-single-img2.webp" alt="" class="img-fluid">
+
+                            <h3>Understanding Self-Soothing: What It Is and Why It Matters at 6 Months
+                            </h3>
+                            <p><b>Self-soothing</b> is your baby's ability to calm themselves and manage their emotions
+                                without
+                                you stepping in every time. It's the skill that allows them to settle back to sleep
+                                after stirring in the night or to play contentedly in their crib for a few minutes.
+                                According to pediatrician Dr. Matthew Badgett, it's about falling asleep without help
+                                and falling back asleep if they wake. This is a fundamental building block for emotional
+                                independence.
+
+                            </p>
+
+                            <p>Teaching self-soothing is not the same as "cry it out." As the American Academy of
+                                Pediatrics emphasizes, it's about helping babies learn calming strategies, not leaving
+                                them to struggle alone. You can read more in this helpful guide on Teaching Babies to
+                                Self-Soothe. Modern approaches recognize that babies need support. While some white
+                                noise machines can be unsafe if too loud, today's safety-rated devices present white
+                                noise at safe, low-decibel levels. Rhythmic tapping devices that mimic a parent's
+                                comforting pat can also provide consistent soothing while your baby practices settling
+                                themselves. These tools support your baby's journey toward independence.
+
+                            </p>
+
+                            <h3>Why is self-soothing important for a 6-month-old?
+                            </h3>
+
+                            <p>At 6 months, your baby's brain and body are developing rapidly, making 6 month old self
+                                soothing especially important and achievable.
+
+                            </p>
+
+
+
+                            <ul>
+                                <li><b>Falling asleep independently:</b> This transforms bedtime from a lengthy
+                                    production into a peaceful routine.
+                                </li>
+                                <li><b>Connecting sleep cycles:</b> Babies who can self-soothe transition between sleep
+                                    cycles without fully waking and crying for you, leading to longer, more consolidated
+                                    sleep.
+                                </li>
+                                <li><b>Reducing night wakings:</b> When your baby can handle brief awakenings on their
+                                    own, it means more sleep for everyone. If you're struggling with this, our post on
+                                    <a href="">Why Your 6 Month Old Keeps Waking Up and How to Fix It</a> can help.
+                                </li>
+                                <li><b>Building confidence:</b> Each time your baby successfully calms themselves, they
+                                    gain a sense of mastery and resilience.
+                                </li>
+                                <li><b>Emotional development:</b> The skills learned now—managing frustration and
+                                    regulating their emotional state—will serve them throughout their lives. Research
+                                    shows that self-soothing is crucial for developing healthy sleep-wake patterns.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+    <!--OUR BENEFIT-->
+
+
+
+
+    <!--FOOTER-->
+    <footer class="ftr">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="ftr-content">
+                        <div class="logo">
+                            <a href="index.html">
+                                <img src="assets/ftr-logo.svg" alt="">
+                            </a>
+                        </div>
+                        <a href="" class="follow-btn">
+                            follow on <span><svg width="46" height="19" viewBox="0 0 46 19" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M5.43822 8.02181C3.60344 7.63497 2.786 7.48373 2.786 6.79669C2.786 6.15069 3.339 5.82845 4.44578 5.82845C5.418 5.82845 6.12967 6.24189 6.65389 7.05205C6.69278 7.11361 6.77444 7.13565 6.84133 7.10221L8.90633 6.08761C8.92381 6.07886 8.93929 6.06672 8.95181 6.05193C8.96434 6.03714 8.97365 6.02002 8.97918 6.0016C8.98471 5.98318 8.98635 5.96386 8.98398 5.9448C8.98162 5.92575 8.97532 5.90736 8.96544 5.89077C8.10833 4.44677 6.52556 3.65637 4.44033 3.65637C1.70178 3.65637 0 4.96813 0 7.05357C0 9.26897 2.072 9.82833 3.90989 10.2152C5.747 10.6028 6.56756 10.754 6.56756 11.441C6.56756 12.1281 5.96944 12.4518 4.77633 12.4518C3.675 12.4518 2.85756 11.9624 2.36367 11.0109C2.35509 10.9942 2.34323 10.9794 2.32875 10.9672C2.31428 10.955 2.29748 10.9458 2.27934 10.94C2.26119 10.9342 2.24205 10.932 2.22301 10.9335C2.20398 10.9349 2.18544 10.9401 2.16844 10.9486L0.108889 11.9396C0.0917094 11.9481 0.0764078 11.9598 0.0638609 11.974C0.051314 11.9883 0.0417685 12.0048 0.0357715 12.0227C0.0297744 12.0405 0.0274437 12.0594 0.0289129 12.0781C0.0303821 12.0969 0.0356224 12.1151 0.0443333 12.1319C0.861778 13.7294 2.53867 14.6285 4.77867 14.6285C7.63156 14.6285 9.35589 13.338 9.35589 11.188C9.35589 9.03717 7.27378 8.41321 5.43822 8.02637V8.02105V8.02181ZM16.5029 3.65637C15.3323 3.65637 14.2979 4.05993 13.5543 4.77889C13.5077 4.82221 13.4307 4.79029 13.4307 4.72797V0.142128C13.4309 0.123408 13.4273 0.104836 13.42 0.0875015C13.4128 0.0701668 13.4021 0.0544186 13.3885 0.0411808C13.375 0.027943 13.3589 0.0174822 13.3411 0.010412C13.3234 0.00334189 13.3044 -0.000195189 13.2852 8.30719e-06H10.7014C10.6823 -0.000195189 10.6633 0.00334189 10.6455 0.010412C10.6278 0.0174822 10.6117 0.027943 10.5981 0.0411808C10.5846 0.0544186 10.5739 0.0701668 10.5666 0.0875015C10.5594 0.104836 10.5558 0.123408 10.556 0.142128V14.3769C10.556 14.456 10.6206 14.5183 10.7014 14.5183H13.2852C13.3043 14.5185 13.3233 14.515 13.3409 14.508C13.3586 14.5009 13.3747 14.4905 13.3883 14.4774C13.4018 14.4642 13.4125 14.4486 13.4198 14.4313C13.4271 14.4141 13.4308 14.3956 13.4307 14.3769V8.13201C13.4307 6.92589 14.3819 6.00097 15.6629 6.00097C16.9454 6.00097 17.8741 6.90613 17.8741 8.13201V14.3762C17.8741 14.4552 17.9379 14.5175 18.0196 14.5175H20.6033C20.6224 14.5177 20.6414 14.5142 20.6591 14.5072C20.6767 14.5002 20.6928 14.4898 20.7064 14.4766C20.7199 14.4635 20.7306 14.4478 20.7379 14.4306C20.7452 14.4133 20.7489 14.3948 20.7488 14.3762V8.13201C20.7488 5.50849 18.9801 3.65637 16.5029 3.65637ZM25.9894 3.24825C24.5871 3.24825 23.2727 3.66625 22.3292 4.26893C22.2979 4.28864 22.2756 4.31939 22.2669 4.35478C22.2582 4.39017 22.2638 4.42748 22.2826 4.45893L23.4212 6.34981C23.4632 6.41745 23.5519 6.44101 23.6211 6.39997C24.3378 5.97976 25.1591 5.76047 25.9949 5.76613C28.2497 5.76613 29.9071 7.31349 29.9071 9.35789C29.9071 11.0998 28.5802 12.3903 26.8987 12.3903C25.5282 12.3903 24.577 11.6136 24.577 10.5184C24.577 9.89141 24.8508 9.37689 25.5648 9.01361C25.5822 9.0049 25.5976 8.99277 25.61 8.97798C25.6224 8.96319 25.6316 8.94606 25.6369 8.92766C25.6422 8.90926 25.6436 8.88998 25.641 8.87103C25.6383 8.85208 25.6317 8.83387 25.6216 8.81753L24.5474 7.04901C24.53 7.02049 24.5028 6.99887 24.4707 6.9879C24.4386 6.97693 24.4035 6.97731 24.3717 6.98897C22.9328 7.50805 21.9217 8.75749 21.9217 10.434C21.9217 12.9709 23.9983 14.8648 26.8963 14.8648C30.2797 14.8648 32.7126 12.5848 32.7126 9.31457C32.7126 5.80945 29.8814 3.24825 25.9894 3.24825ZM40.2702 3.63509C38.9636 3.63509 37.7953 4.10629 36.9437 4.93241C36.9336 4.94264 36.9206 4.94966 36.9064 4.95258C36.8922 4.95549 36.8774 4.95415 36.864 4.94874C36.8505 4.94333 36.8391 4.93409 36.8311 4.92223C36.8231 4.91037 36.819 4.89644 36.8192 4.88225V3.88665C36.8193 3.86799 36.8156 3.8495 36.8083 3.83226C36.8011 3.81501 36.7903 3.79935 36.7768 3.78619C36.7633 3.77304 36.7472 3.76265 36.7295 3.75562C36.7118 3.7486 36.6929 3.74509 36.6738 3.74529H34.1577C34.1384 3.74498 34.1194 3.74844 34.1015 3.75547C34.0837 3.76249 34.0675 3.77294 34.0538 3.78619C34.0402 3.79943 34.0294 3.81522 34.0222 3.8326C34.0149 3.84999 34.0112 3.86862 34.0114 3.88741V18.1009C34.0114 18.18 34.076 18.2423 34.1577 18.2423H36.7399C36.759 18.2426 36.7781 18.2392 36.7958 18.2322C36.8136 18.2252 36.8298 18.2148 36.8434 18.2017C36.857 18.1885 36.8678 18.1728 36.8752 18.1555C36.8825 18.1382 36.8862 18.1196 36.8861 18.1009V13.4398C36.8861 13.3775 36.9631 13.3464 37.0106 13.3866C37.8591 14.1558 38.983 14.6049 40.2694 14.6049C43.3004 14.6049 45.6641 12.2193 45.6641 9.12001C45.6641 6.02073 43.2981 3.63509 40.2702 3.63509ZM39.7802 12.1972C38.0574 12.1972 36.7508 10.8642 36.7508 9.10101C36.7508 7.33781 38.0551 6.00401 39.781 6.00401C41.5077 6.00401 42.8089 7.31577 42.8089 9.10101C42.8089 10.8855 41.5248 12.1972 39.7787 12.1972H39.7802Z"
+                                        fill="#2E2E2E" />
+                                </svg>
+                            </span>
+                        </a>
+
+                        <h5>follow us</h5>
+                        <div class="social">
+                            <a href="" target="_blank">
+                                <img src="assets/ftr-icon1.png" alt="">
+                            </a>
+                            <a href="" target="_blank">
+                                <img src="assets/ftr-icon2.png" alt="">
+                            </a>
+                            <a href="" target="_blank">
+                                <img src="assets/ftr-icon3.png" alt="">
+                            </a>
+                            <a href="" target="_blank">
+                                <img src="assets/ftr-icon4.png" alt="">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="ftr-content ft-links">
+                        <h4>Quick Links</h4>
+                        <ul class="list-unstyled p-0 m-0">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="">About Us</a></li>
+                            <li><a href="">Insight</a></li>
+                            <li><a href="">Shipping & Delivery</a></li>
+                            <li><a href="">Contact Us</a></li>
+                            <li><a href="">Return & Refund Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-12 col-lg-4">
+                    <div class="ftr-content">
+                        <h3>Stay in Touch</h3>
+                        <p>Stay up to date with all things Sleepy Baby! Sign up now for a free Baby Sleep Guide.</p>
+                        <form action="">
+                            <div class="form-group">
+                                <input type="text" placeholder="Name">
+                            </div>
+                            <div class="form-group">
+                                <input type="mail" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" placeholder="Phone Number">
+                            </div>
+                            <div class="btnn-group">
+                                <input type="submit" value="Submit Now">
+                            </div>
+                        </form>
+
+                        <span>We Promise not to use your email for Spam! You can unsubscribe at any time.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="ftr-btm">
+            <div class="container">
+                <div class="row align-items-center g-4">
+                    <div class="col-12 col-md-6">
+                        <p>© 2026, <a href="index.html">Sleepy Baby</a> Powered by Shopify| <a href="">Privacy
+                                policy</a> | <a href="">Terms of
+                                service</a> | <a href="">Refund policy</a></p>
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                        <div class="ftr-btm-img">
+                            <img src="assets/ftr-pay.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!--FOOTER-->
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/1.9.0/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollToPlugin.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ModifiersPlugin.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+    <script src="assets/edit.js"></script>
+</body>
+
+</html>
